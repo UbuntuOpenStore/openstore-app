@@ -1,5 +1,10 @@
 # OpenStore App Changelog
 
+## v4.2.1
+
+- Release for 26.04
+- Translation update, thank you translators!
+
 ## v4.2.0
 
 - Added Qt 6 support for 26.04 (coming soon)

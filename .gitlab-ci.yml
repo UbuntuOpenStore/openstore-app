@@ -42,19 +42,6 @@ check:
         IMAGE_BASE: clickable/ci-ut26.04-1.x
         CLICKABLE_ARGS: "-c clickable-qt6.yaml"
 
-.matrix_publish:
-  parallel:
-    matrix:
-      - ARCH: arm64
-        IMAGE_BASE: clickable/ci-20.04
-        CLICKABLE_ARGS: ""
-      - ARCH: armhf
-        IMAGE_BASE: clickable/ci-20.04
-        CLICKABLE_ARGS: ""
-      - ARCH: amd64
-        IMAGE_BASE: clickable/ci-20.04
-        CLICKABLE_ARGS: ""
-
 build:
   extends: [.artifacts, .matrix_build]
   stage: build
@@ -65,7 +52,7 @@ build:
     - clickable build $CLICKABLE_ARGS
 
 publish:
-  extends: [.artifacts, .matrix_publish]
+  extends: [.artifacts, .matrix_build]
   stage: deploy
   image: $IMAGE_BASE-$ARCH
   rules:

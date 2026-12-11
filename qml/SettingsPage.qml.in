@@ -43,11 +43,17 @@ Page {
             id: layout
             width: Math.min(scrollView.width, units.gu(120))
             x: (scrollView.width - width) / 2
-            anchors.topMargin: units.gu(1)
 
             Column {
                 anchors.horizontalCenter: parent.horizontalCenter
-                height: units.gu(18)
+                height: units.gu(22)
+                spacing: units.gu(1)
+
+                Item {
+                    // spacer
+                    width: parent.width
+                    height: units.gu(1)
+                }
 
                 LomiriShape {
                     width: units.gu(16)

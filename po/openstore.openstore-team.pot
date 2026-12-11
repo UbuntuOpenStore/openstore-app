@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openstore.openstore-team\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-05 05:11+0000\n"
+"POT-Creation-Date: 2026-12-11 04:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -147,7 +147,7 @@ msgstr ""
 msgid "N/A"
 msgstr ""
 
-#: ../qml/AppDetailsPage.qml.in:658 ../qml/SettingsPage.qml.in:181
+#: ../qml/AppDetailsPage.qml.in:658 ../qml/SettingsPage.qml.in:187
 msgid "Source Code"
 msgstr ""
 
@@ -1175,52 +1175,52 @@ msgstr ""
 msgid "Search in OpenStore..."
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:70
+#: ../qml/SettingsPage.qml.in:76
 msgid "OpenStore Account (optional, for leaving reviews)"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:78 ../qml/SignInPage.qt5.qml.in:31
+#: ../qml/SettingsPage.qml.in:84 ../qml/SignInPage.qt5.qml.in:31
 #: ../qml/SignInPage.qt6.qml.in:31
 msgid "Sign in"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:95
+#: ../qml/SettingsPage.qml.in:101
 msgid "Sign out"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:108
+#: ../qml/SettingsPage.qml.in:114
 msgid "General"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:115
+#: ../qml/SettingsPage.qml.in:121
 msgid "Enable snap support"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:133
+#: ../qml/SettingsPage.qml.in:139
 msgid "Only show Lomiri-compatible snaps"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:151
+#: ../qml/SettingsPage.qml.in:157
 msgid "Sources"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:159
+#: ../qml/SettingsPage.qml.in:165
 msgid "Refresh catalog"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:164
+#: ../qml/SettingsPage.qml.in:170
 msgid "About OpenStore"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:171
+#: ../qml/SettingsPage.qml.in:177
 msgid "API server"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:190
+#: ../qml/SettingsPage.qml.in:196
 msgid "Report an issue"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:199
+#: ../qml/SettingsPage.qml.in:205
 msgid "Additional Icons by"
 msgstr ""
 

@@ -257,7 +257,7 @@ MainView {
         }
         function onPackageInstallationFailed() {
             contentHubInstallInProgress = false;
-            showInstallationError(BackendInstaller.installer.lastError)
+            showInstallationError(BackendInstaller.installer.lastError, BackendInstaller.installer.lastOperation);
         }
     }
 
@@ -476,8 +476,8 @@ MainView {
 
     // Shown for any install/remove/update failure. Kept on the persistent
     // MainView so pages that close before a result arrives can still report it.
-    function showInstallationError(message) {
-        PopupUtils.open(installationError, root, { message: message || "" })
+    function showInstallationError(message, operation) {
+        PopupUtils.open(installationError, root, { message: message || "", operation: operation || "" })
     }
 
     // *** WORKAROUNDS ***

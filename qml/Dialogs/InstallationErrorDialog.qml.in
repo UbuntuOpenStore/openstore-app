@@ -23,8 +23,22 @@ Dialog {
     id: installationErrorDialog
     // Optional installer-specific detail appended to the generic message.
     property string message
-    title: i18n.tr("Installation failed")
-    text: i18n.tr("The package could not be installed.") + " " + (message || "")
+    // Names the operation that failed ("install", "remove", "download")
+    property string operation
+
+    title: operation === "remove" ? i18n.tr("Removal failed") : i18n.tr("Installation failed")
+    text: {
+        var reason;
+        if (operation === "remove") {
+            reason = i18n.tr("The package could not be removed.");
+        } else if (operation === "download") {
+            reason = i18n.tr("The package could not be downloaded.");
+        } else {
+            reason = i18n.tr("The package could not be installed.");
+        }
+        return reason + " " + (message || "");
+    }
+
     Button {
         color: theme.palette.normal.positive
         text: i18n.tr("OK")

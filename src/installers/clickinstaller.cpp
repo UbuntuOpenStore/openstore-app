@@ -17,6 +17,7 @@
 
 #include "clickinstaller.h"
 
+#include <QDBusPendingCallWatcher>
 #include <QDBusReply>
 #include <QDebug>
 #include <QFile>
@@ -30,6 +31,8 @@ ClickInstaller::ClickInstaller(QObject* parent)
   : QObject(parent)
   , m_installerProcess(0)
   , m_download(0)
+  , m_isLocalInstall(false)
+  , m_dbusCallPending(false)
   , m_bus(QDBusConnection::systemBus())
   , m_iface("com.lomiri.click", "/com/lomiri/click", "com.lomiri.click", m_bus)
 {
@@ -38,7 +41,7 @@ ClickInstaller::ClickInstaller(QObject* parent)
 
 bool ClickInstaller::busy() const
 {
-  return m_installerProcess != 0 || m_download != 0;
+  return m_installerProcess != 0 || m_download != 0 || m_dbusCallPending;
 }
 
 bool ClickInstaller::isLocalInstall() const
@@ -81,21 +84,21 @@ void ClickInstaller::removePackage(const QString& appId, const QString& version)
     return;
   }
   qDebug() << "starting package removal:" << appId << version << m_iface.isValid();
+  m_lastOperation = QStringLiteral("remove");
 
   if (m_iface.isValid()) {
-    auto reply = m_iface.call("Remove", appId);
-    if (reply.type() == QDBusMessage::ErrorMessage) {
-      qCritical() << "Error removing package" << appId;
-      Q_EMIT packageInstallationFailed();
-    } else {
-      Q_EMIT packageInstalled();
-    }
-  } else {
-    m_installerProcess = new QProcess(this);
-    connect(m_installerProcess, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(installerFinished(int, QProcess::ExitStatus)));
-    connect(m_installerProcess, SIGNAL(stateChanged(QProcess::ProcessState)), this, SLOT(processStatusChanged(QProcess::ProcessState)));
-    m_installerProcess->start("pkcon", QStringList() << "remove" << appId + ";" + version + ";all;local:click");
+    m_dbusCallPending = true;
+    QDBusPendingCall call = m_iface.asyncCall("Remove", appId);
+    QDBusPendingCallWatcher* watcher = new QDBusPendingCallWatcher(call, this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, &ClickInstaller::onDBusCallFinished);
+    Q_EMIT busyChanged();
+    return;
   }
+
+  m_installerProcess = new QProcess(this);
+  connect(m_installerProcess, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(installerFinished(int, QProcess::ExitStatus)));
+  connect(m_installerProcess, SIGNAL(stateChanged(QProcess::ProcessState)), this, SLOT(processStatusChanged(QProcess::ProcessState)));
+  m_installerProcess->start("pkcon", QStringList() << "remove" << appId + ";" + version + ";all;local:click");
   Q_EMIT busyChanged();
 }
 
@@ -138,36 +141,67 @@ void ClickInstaller::installLocalPackage(const QString& packageFilePath)
     return;
   }
   qDebug() << "starting installer:" << packageFilePath << m_iface.isValid();
+  m_lastOperation = QStringLiteral("install");
 
   if (m_iface.isValid()) {
-    auto reply = m_iface.call("Install", packageFilePath);
-    if (reply.type() == QDBusMessage::ErrorMessage) {
-      qCritical() << "Error Installing package" << packageFilePath;
-      Q_EMIT packageInstallationFailed();
-    } else {
-      Q_EMIT packageInstalled();
-    }
-  } else {
-    m_installerProcess = new QProcess(this);
-    connect(m_installerProcess, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(installerFinished(int, QProcess::ExitStatus)));
-    connect(m_installerProcess, SIGNAL(stateChanged(QProcess::ProcessState)), this, SLOT(processStatusChanged(QProcess::ProcessState)));
-    m_installerProcess->start("pkcon",
-                              QStringList() << "install-local"
-                                            << "--allow-untrusted" << packageFilePath);
+    m_dbusCallPending = true;
+    QDBusPendingCall call = m_iface.asyncCall("Install", packageFilePath);
+    QDBusPendingCallWatcher* watcher = new QDBusPendingCallWatcher(call, this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, &ClickInstaller::onDBusCallFinished);
+    Q_EMIT busyChanged();
+    return;
   }
+
+  m_installerProcess = new QProcess(this);
+  connect(m_installerProcess, SIGNAL(finished(int, QProcess::ExitStatus)), this, SLOT(installerFinished(int, QProcess::ExitStatus)));
+  connect(m_installerProcess, SIGNAL(stateChanged(QProcess::ProcessState)), this, SLOT(processStatusChanged(QProcess::ProcessState)));
+  m_installerProcess->start("pkcon",
+                            QStringList() << "install-local"
+                                          << "--allow-untrusted" << packageFilePath);
+  Q_EMIT busyChanged();
+}
+
+void ClickInstaller::onDBusCallFinished(QDBusPendingCallWatcher* watcher)
+{
+  watcher->deleteLater();
+
+  const QDBusMessage reply = watcher->reply();
+  const bool failed = (reply.type() == QDBusMessage::ErrorMessage);
+
+  m_dbusCallPending = false;
+
+  if (failed) {
+    qCritical() << "Error in com.lomiri.click call:" << reply.errorName() << reply.errorMessage();
+    m_lastErrorName = reply.errorName();
+    m_lastError = reply.errorMessage();
+    Q_EMIT packageInstallationFailed();
+  } else {
+    m_lastError.clear();
+    m_lastErrorName.clear();
+    Q_EMIT packageInstalled();
+  }
+
   Q_EMIT busyChanged();
 }
 
 void ClickInstaller::installerFinished(int exitCode, QProcess::ExitStatus exitStatus)
 {
   qDebug() << "installing finished" << exitCode << exitStatus;
-  qDebug() << "stdout:" << QString::fromUtf8(m_installerProcess->readAll());
+  const QString output = QString::fromUtf8(m_installerProcess->readAll());
+  qDebug() << "stdout:" << output;
   m_installerProcess->deleteLater();
   m_installerProcess = 0;
   Q_EMIT busyChanged();
   if (exitCode == 0 && exitStatus == 0) {
+    m_lastError.clear();
+    m_lastErrorName.clear();
     Q_EMIT packageInstalled();
   } else {
+    m_lastErrorName = (exitStatus == QProcess::CrashExit) ? QStringLiteral("Crashed") : QStringLiteral("Failed");
+    m_lastError = output.trimmed();
+    if (m_lastError.isEmpty()) {
+      m_lastError = QStringLiteral("pkcon exited with code %1").arg(exitCode);
+    }
     Q_EMIT packageInstallationFailed();
   }
 }
@@ -206,6 +240,21 @@ void ClickInstaller::downloadFinished()
     m_download = 0;
 
     Q_EMIT busyChanged();
+
+    return;
+  }
+
+  if (m_download->attribute(QNetworkRequest::RedirectionTargetAttribute).toString().isEmpty() &&
+      m_download->error() != QNetworkReply::NoError) {
+    qWarning() << "Download failed:" << m_download->errorString();
+    m_lastOperation = QStringLiteral("download");
+    m_lastErrorName = m_download->errorString();
+    m_lastError = QStringLiteral("Could not download the package.");
+    m_download = 0;
+
+    Q_EMIT downloadProgressChanged();
+    Q_EMIT busyChanged();
+    Q_EMIT packageInstallationFailed();
 
     return;
   }

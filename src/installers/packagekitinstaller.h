@@ -30,6 +30,7 @@ class PackageKitInstaller : public QObject
   Q_PROPERTY(int downloadProgress READ downloadProgress NOTIFY downloadProgressChanged)
   Q_PROPERTY(QString lastError READ lastError NOTIFY packageInstallationFailed)
   Q_PROPERTY(QString lastErrorName READ lastErrorName NOTIFY packageInstallationFailed)
+  Q_PROPERTY(QString lastOperation READ lastOperation NOTIFY packageInstallationFailed)
 
 public:
   explicit PackageKitInstaller(QObject* parent = 0);
@@ -38,6 +39,7 @@ public:
   int downloadProgress() const { return m_downloadProgress; }
   QString lastError() const { return m_lastError; }
   QString lastErrorName() const { return m_lastErrorName; }
+  QString lastOperation() const { return m_operation; }
   PackageKit::Transaction::Role lastRole() const { return m_lastRole; }
 
 Q_SIGNALS:

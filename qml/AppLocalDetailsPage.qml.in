@@ -57,7 +57,7 @@ Page {
                             const mainView = root;
                             request.complete.connect(function() {
                                 if (request.error) {
-                                    mainView.showInstallationError(request.errorString);
+                                    mainView.showInstallationError(request.errorString, "remove");
                                 }
                                 model.refresh();
                             });

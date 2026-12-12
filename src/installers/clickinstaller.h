@@ -19,6 +19,7 @@
 #define CLICKINSTALLER_H
 
 #include <QDBusInterface>
+#include <QDBusPendingCall>
 #include <QFile>
 #include <QObject>
 #include <QProcess>
@@ -32,6 +33,9 @@ class ClickInstaller : public QObject
   Q_PROPERTY(bool busy READ busy NOTIFY busyChanged)
   Q_PROPERTY(bool isLocalInstall READ isLocalInstall NOTIFY isLocalInstallChanged)
   Q_PROPERTY(int downloadProgress READ downloadProgress NOTIFY downloadProgressChanged)
+  Q_PROPERTY(QString lastError READ lastError NOTIFY packageInstallationFailed)
+  Q_PROPERTY(QString lastErrorName READ lastErrorName NOTIFY packageInstallationFailed)
+  Q_PROPERTY(QString lastOperation READ lastOperation NOTIFY packageInstallationFailed)
 
 public:
   explicit ClickInstaller(QObject* parent = 0);
@@ -39,6 +43,9 @@ public:
   bool busy() const;
   bool isLocalInstall() const;
   int downloadProgress() const;
+  QString lastError() const { return m_lastError; }
+  QString lastErrorName() const { return m_lastErrorName; }
+  QString lastOperation() const { return m_lastOperation; }
 
 Q_SIGNALS:
   void busyChanged();
@@ -63,6 +70,8 @@ private Q_SLOTS:
   void slotDownloadProgress();
   void downloadFinished();
 
+  void onDBusCallFinished(QDBusPendingCallWatcher* watcher);
+
 private:
   QProcess* m_installerProcess;
   QNetworkReply* m_download;
@@ -71,6 +80,12 @@ private:
   QFile m_file;
 
   bool m_isLocalInstall;
+
+  QString m_lastError;
+  QString m_lastErrorName;
+  QString m_lastOperation;
+
+  bool m_dbusCallPending;
 
   QDBusConnection m_bus;
   QDBusInterface m_iface;

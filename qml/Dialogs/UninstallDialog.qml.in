@@ -31,16 +31,16 @@ Dialog {
         text: i18n.tr("Remove")
         color: theme.palette.normal.negative
         onClicked: {
+            PopupUtils.close(removeQuestionDialog);
             removeQuestionDialog.accepted();
-            PopupUtils.close(removeQuestionDialog)
         }
     }
 
     Button {
         text: i18n.tr("Cancel")
         onClicked: {
+            PopupUtils.close(removeQuestionDialog);
             removeQuestionDialog.rejected();
-            PopupUtils.close(removeQuestionDialog)
         }
 
     }

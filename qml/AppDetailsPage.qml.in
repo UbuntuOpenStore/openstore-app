@@ -138,12 +138,6 @@ Page {
                 onTriggered: {
                     var popup = PopupUtils.open(removeQuestion, root, {pkgName: app.name || app.id});
                     popup.accepted.connect(function() {
-                        const model = appDetailsPage.localAppModel;
-                        if (model) {
-                            app.updated.connect(function() {
-                                model.refresh();
-                            });
-                        }
                         app.remove();
                     })
                 }
@@ -478,12 +472,6 @@ Page {
                         onClicked: {
                             var popup = PopupUtils.open(removeQuestion, root, {pkgName: app.name || app.id});
                             popup.accepted.connect(function() {
-                                const model = appDetailsPage.localAppModel;
-                                if (model) {
-                                    app.updated.connect(function() {
-                                        model.refresh();
-                                    });
-                                }
                                 app.remove();
                             })
                         }

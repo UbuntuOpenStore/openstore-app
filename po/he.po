@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 04:08+0000\n"
-"PO-Revision-Date: 2026-05-07 20:11+0000\n"
-"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"PO-Revision-Date: 2026-12-14 15:50+0000\n"
+"Last-Translator: Yaron Shahrabani <yaron@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-app/he/>\n"
 "Language: he\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../qml/AppDetailsPage.qml.in:128 ../qml/AppLocalDetailsPage.qml.in:35
 msgid "App details"
@@ -50,13 +50,13 @@ msgstr "גודל התקנה: "
 
 #: ../qml/AppDetailsPage.qml.in:191
 msgid "plus dependencies"
-msgstr ""
+msgstr "עם תלויות"
 
 #: ../qml/AppDetailsPage.qml.in:193
 msgid "plus %1 dependency"
 msgid_plural "plus %1 dependencies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "עם תלות"
+msgstr[1] "עם %1 תלויות"
 
 #: ../qml/AppDetailsPage.qml.in:197
 msgid "Download Size: "
@@ -72,7 +72,7 @@ msgstr ""
 
 #: ../qml/AppDetailsPage.qml.in:288
 msgid "This is a Snap package provided by the Snapcraft Store"
-msgstr ""
+msgstr "יש חבילת Snap שמסופקת על ידי החנות Snapcraft"
 
 #: ../qml/AppDetailsPage.qml.in:317 ../qml/AppLocalDetailsPage.qml.in:128
 #: ../qml/Components/HighlightedApp.qml.in:117
@@ -296,7 +296,7 @@ msgstr "תצוגת אתרים"
 
 #: ../qml/AppDetailsPage.qml.in:846 ../qml/AppDetailsPage.qml.in:854
 msgid "Unknown"
-msgstr ""
+msgstr "לא ידוע"
 
 #: ../qml/AppDetailsPage.qml.in:850
 msgid "Full System Access"
@@ -355,23 +355,23 @@ msgstr "אין מה לראות כאן עדיין!"
 
 #: ../qml/Components/ContentRating.qml.in:27
 msgid "Cartoon Violence"
-msgstr ""
+msgstr "אלימות מצוירת"
 
 #: ../qml/Components/ContentRating.qml.in:28
 msgid "Fantasy Violence"
-msgstr ""
+msgstr "אלימות פנטזיה"
 
 #: ../qml/Components/ContentRating.qml.in:29
 msgid "Realistic Violence"
-msgstr ""
+msgstr "אלימות מציאותית"
 
 #: ../qml/Components/ContentRating.qml.in:30
 msgid "Bloodshed"
-msgstr ""
+msgstr "שפיכות דמים"
 
 #: ../qml/Components/ContentRating.qml.in:31
 msgid "Sexual Violence"
-msgstr ""
+msgstr "אלימות מינית"
 
 #: ../qml/Components/ContentRating.qml.in:32
 msgid "Desecration"
@@ -479,15 +479,15 @@ msgstr ""
 
 #: ../qml/Components/ContentRating.qml.in:66
 msgid "Realistic characters with graphic violence"
-msgstr ""
+msgstr "דמויות מציאותיות עם אלימות גרפית"
 
 #: ../qml/Components/ContentRating.qml.in:69
 msgid "Unrealistic bloodshed"
-msgstr ""
+msgstr "שפיכות דמים לא מציאותית"
 
 #: ../qml/Components/ContentRating.qml.in:70
 msgid "Realistic bloodshed"
-msgstr ""
+msgstr "שפיכות דמים מציאותית"
 
 #: ../qml/Components/ContentRating.qml.in:71
 msgid "Depictions of bloodshed and the mutilation of body parts"
@@ -495,15 +495,15 @@ msgstr ""
 
 #: ../qml/Components/ContentRating.qml.in:74
 msgid "Rape or other violent sexual behavior"
-msgstr ""
+msgstr "אונס או התנהגות מינית אלימה אחרת"
 
 #: ../qml/Components/ContentRating.qml.in:77
 msgid "Visible dead human remains"
-msgstr ""
+msgstr "שרידי גופות גלויים"
 
 #: ../qml/Components/ContentRating.qml.in:78
 msgid "Dead human remains that are exposed to the elements"
-msgstr ""
+msgstr "שרידי גופות שחשופים ברמת הרכיבים"
 
 #: ../qml/Components/ContentRating.qml.in:79
 msgid ""
@@ -694,20 +694,16 @@ msgid "Intense"
 msgstr ""
 
 #: ../qml/Components/ContentRating.qml.in:213
-#, fuzzy
-#| msgid "Content Exchange"
 msgid "Content Rating"
-msgstr "חילופי תוכן"
+msgstr "דירוג תוכן"
 
 #: ../qml/Components/ContentRating.qml.in:270
 msgid "This app has not been rated"
 msgstr ""
 
 #: ../qml/Components/ContentRating.qml.in:271
-#, fuzzy
-#| msgid "All Types"
 msgid "All Ages"
-msgstr "כל הסוגים"
+msgstr "כל הגילים"
 
 #: ../qml/Components/ContentRating.qml.in:282
 msgid "No concerning content"
@@ -855,11 +851,8 @@ msgid "Install this app to review it"
 msgstr "יש להתקין את היישומון כדי לסקר אותו"
 
 #: ../qml/Components/ReviewPreview.qml.in:298
-#, fuzzy
-#| msgid "%1 review. "
-#| msgid_plural "%1 reviews. "
 msgid "No reviews yet"
-msgstr "ביקורת %1. "
+msgstr "אין ביקורות עדיין"
 
 #: ../qml/Dialogs/DonationDialog.qml.in:23
 msgid "Donating"
@@ -943,17 +936,13 @@ msgid "Web Apps"
 msgstr "יישומוני דפדפן"
 
 #: ../qml/Dialogs/FilterDialog.qml.in:152
-#, fuzzy
-#| msgid "Package contents"
 msgid "Package Type"
-msgstr "תוכן החבילה"
+msgstr "סוג החבילה"
 
 #: ../qml/Dialogs/FilterDialog.qml.in:160
 #: ../qml/Dialogs/FilterDialog.qml.in:174
-#, fuzzy
-#| msgid "Alcohol"
 msgid "All"
-msgstr "אלכוהול"
+msgstr "הכול"
 
 #: ../qml/Dialogs/FilterDialog.qml.in:161
 msgid "Click"
@@ -995,10 +984,8 @@ msgid "Installation failed"
 msgstr "ההתקנה נכשלה"
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:29
-#, fuzzy
-#| msgid "Remove"
 msgid "Removal failed"
-msgstr "הסרה"
+msgstr "ההסרה נכשלה"
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:33
 msgid "The package could not be removed."
@@ -1009,11 +996,8 @@ msgid "The package could not be downloaded."
 msgstr ""
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:37
-#, fuzzy
-#| msgid ""
-#| "The package could not be installed. Make sure it is a valid click package."
 msgid "The package could not be installed."
-msgstr "לא ניתן להתקין חבילה. נא לוודא שהחבילה היא חבילת click תקינה."
+msgstr "לא ניתן להתקין חבילה."
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:44 ../qml/Main.qml.in:432
 #: ../qml/Main.qml.in:447
@@ -1065,30 +1049,19 @@ msgid "Don't show this warning again"
 msgstr ""
 
 #: ../qml/Dialogs/SnapWarningDialog.qml.in:41
-#, fuzzy
-#| msgid "I understand the risks"
 msgid "I understand"
-msgstr "הסיכונים ברורים לי"
+msgstr "ברור לי"
 
 #. TRANSLATORS: %1 is the number of library and tool updates
 #: ../qml/Dialogs/SystemUpdatesDialog.qml.in:24
-#, fuzzy
-#| msgid "Available updates (%1)"
 msgid "Library and tool updates (%1)"
-msgstr "עדכונים זמינים (%1)"
+msgstr "עדכוני ספריות וכלים (%1)"
 
 #: ../qml/Dialogs/SystemUpdatesDialog.qml.in:25
 msgid "These will be updated along with your apps when you choose Update all."
 msgstr ""
 
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:28
-#, fuzzy
-#| msgid ""
-#| "This app has access to restricted parts of the system and all of your "
-#| "data. It has the potential break your system. While the OpenStore "
-#| "maintainers have reviewed the code for this app for safety, they are not "
-#| "responsible for anything bad that might happen to your device or data "
-#| "from installing this app."
 msgid ""
 "This app has access to restricted parts of the system and all of your data. "
 "It has the potential to break your system. The OpenStore maintainers have "
@@ -1096,18 +1069,10 @@ msgid ""
 "bad that might happen to your device or data from installing this app."
 msgstr ""
 "ליישומון הזה יש גישה לחלקים מוגבלים במערכת ולכל הנתונים שלך. הוא יכול להזיק "
-"למערכת שלך. אמנם המתחזקים של OpenStore בדקו את הקוד של היישומון הזה למען "
-"בטיחותך, אך הם אינם אחראים לשום דבר רע שעלול לקרות למכשיר שלך או לנתונים עקב "
-"התקנת יישומון זה."
+"למערכת שלך.המתחזקים של OpenStore לא בדקו את הקוד של היישומון הזה והם אינם "
+"אחראים לשום דבר רע שעלול לקרות למכשיר שלך או לנתונים עקב התקנת יישומון זה."
 
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:29
-#, fuzzy
-#| msgid ""
-#| "This app has access to restricted parts of the system and all of your "
-#| "data. It has the potential break your system. While the OpenStore "
-#| "maintainers have reviewed the code for this app for safety, they are not "
-#| "responsible for anything bad that might happen to your device or data "
-#| "from installing this app."
 msgid ""
 "This app has access to restricted parts of the system and all of your data. "
 "It has the potential to break your system. While the OpenStore maintainers "
@@ -1209,10 +1174,8 @@ msgstr "יישומונים מותקנים (%1)"
 
 #. TRANSLATORS: %1 is the number of installed snap apps
 #: ../qml/InstalledAppsPage.qml.in:225
-#, fuzzy
-#| msgid "Installed apps (%1)"
 msgid "Installed Snap apps (%1)"
-msgstr "יישומונים מותקנים (%1)"
+msgstr "יישומוני Snap מותקנים (%1)"
 
 #: ../qml/InstalledAppsPage.qml.in:330
 msgid "No apps found"
@@ -1266,20 +1229,16 @@ msgid "General"
 msgstr ""
 
 #: ../qml/SettingsPage.qml.in:123
-#, fuzzy
-#| msgid "Get support"
 msgid "Enable snap support"
-msgstr "קבלת תמיכה"
+msgstr "הפעלת תמיכה ב־Snap"
 
 #: ../qml/SettingsPage.qml.in:141
 msgid "Only show Lomiri-compatible snaps"
 msgstr ""
 
 #: ../qml/SettingsPage.qml.in:159
-#, fuzzy
-#| msgid "Source Code"
 msgid "Sources"
-msgstr "קוד מקור"
+msgstr "מקורות"
 
 #: ../qml/SettingsPage.qml.in:167
 msgid "Refresh catalog"

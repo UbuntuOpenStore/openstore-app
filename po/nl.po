@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openstore\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-22 12:41+0000\n"
+"POT-Creation-Date: 2026-12-14 04:08+0000\n"
 "PO-Revision-Date: 2026-08-11 14:52+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/open-store-io/"
@@ -20,40 +20,50 @@ msgstr ""
 "X-Generator: Weblate 2026.9.dev0\n"
 "X-Launchpad-Export-Date: 2017-05-26 05:59+0000\n"
 
-#: ../qml/AppDetailsPage.qml.in:120 ../qml/AppLocalDetailsPage.qml.in:35
+#: ../qml/AppDetailsPage.qml.in:128 ../qml/AppLocalDetailsPage.qml.in:35
 msgid "App details"
 msgstr "Appinformatie"
 
-#: ../qml/AppDetailsPage.qml.in:127 ../qml/AppDetailsPage.qml.in:449
+#: ../qml/AppDetailsPage.qml.in:135 ../qml/AppDetailsPage.qml.in:469
 #: ../qml/AppLocalDetailsPage.qml.in:42
-#: ../qml/Dialogs/UninstallDialog.qml.in:33
+#: ../qml/Dialogs/UninstallDialog.qml.in:31
 msgid "Remove"
 msgstr "Verwijderen"
 
-#: ../qml/AppDetailsPage.qml.in:170 ../qml/Components/PackageListItem.qml.in:34
-#: ../qml/Components/PackageTile.qml.in:79
+#: ../qml/AppDetailsPage.qml.in:176 ../qml/Components/PackageListItem.qml.in:35
+#: ../qml/Components/PackageTile.qml.in:94
 msgid "App"
 msgstr "App"
 
-#: ../qml/AppDetailsPage.qml.in:171 ../qml/Components/PackageListItem.qml.in:35
-#: ../qml/Components/PackageTile.qml.in:80
+#: ../qml/AppDetailsPage.qml.in:177 ../qml/Components/PackageListItem.qml.in:36
+#: ../qml/Components/PackageTile.qml.in:95
 msgid "Bookmark"
 msgstr "Bladwijzer"
 
-#: ../qml/AppDetailsPage.qml.in:172 ../qml/Components/PackageListItem.qml.in:36
-#: ../qml/Components/PackageTile.qml.in:81
+#: ../qml/AppDetailsPage.qml.in:178 ../qml/Components/PackageListItem.qml.in:37
+#: ../qml/Components/PackageTile.qml.in:96
 msgid "Web App"
 msgstr "Webapp"
 
-#: ../qml/AppDetailsPage.qml.in:182
+#: ../qml/AppDetailsPage.qml.in:189
 msgid "Install Size: "
 msgstr "Installatiegrootte: "
 
-#: ../qml/AppDetailsPage.qml.in:183
+#: ../qml/AppDetailsPage.qml.in:191
+msgid "plus dependencies"
+msgstr ""
+
+#: ../qml/AppDetailsPage.qml.in:193
+msgid "plus %1 dependency"
+msgid_plural "plus %1 dependencies"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/AppDetailsPage.qml.in:197
 msgid "Download Size: "
 msgstr "Downloadgrootte: "
 
-#: ../qml/AppDetailsPage.qml.in:257
+#: ../qml/AppDetailsPage.qml.in:271
 msgid ""
 "The installed version of this app doesn't come from the OpenStore server. "
 "You can install the latest stable update by tapping the button below."
@@ -62,36 +72,36 @@ msgstr ""
 "kunt de nieuwste stabiele versie installeren door op onderstaande knop te "
 "drukken."
 
-#: ../qml/AppDetailsPage.qml.in:274
+#: ../qml/AppDetailsPage.qml.in:288
 msgid "This is a Snap package provided by the Snapcraft Store"
 msgstr "Dit is een snappakket, aangeboden door de Snapcraft-winkel"
 
-#: ../qml/AppDetailsPage.qml.in:303 ../qml/AppLocalDetailsPage.qml.in:116
+#: ../qml/AppDetailsPage.qml.in:317 ../qml/AppLocalDetailsPage.qml.in:128
 #: ../qml/Components/HighlightedApp.qml.in:117
 msgid "Open"
 msgstr "Openen"
 
-#: ../qml/AppDetailsPage.qml.in:324
+#: ../qml/AppDetailsPage.qml.in:345
 msgid "The OpenStore is installed!"
 msgstr "De OpenStore is geïnstalleerd!"
 
-#: ../qml/AppDetailsPage.qml.in:333
+#: ../qml/AppDetailsPage.qml.in:354
 msgid "Install stable version"
 msgstr "Stabiele versie installeren"
 
-#: ../qml/AppDetailsPage.qml.in:336
+#: ../qml/AppDetailsPage.qml.in:357
 msgid "Upgrade"
 msgstr "Bijwerken"
 
-#: ../qml/AppDetailsPage.qml.in:339
+#: ../qml/AppDetailsPage.qml.in:360
 msgid "Install"
 msgstr "Installeren"
 
-#: ../qml/AppDetailsPage.qml.in:435
+#: ../qml/AppDetailsPage.qml.in:455
 msgid "This app is not compatible with your system."
 msgstr "Deze app is niet compatibel met het systeem."
 
-#: ../qml/AppDetailsPage.qml.in:474
+#: ../qml/AppDetailsPage.qml.in:488
 msgid ""
 "This app has access to restricted parts of the system and all of your data, "
 "see below for details."
@@ -99,241 +109,241 @@ msgstr ""
 "Deze app heeft toegang tot afgeschermde delen van het systeem en je "
 "gegevens. Bekijk hieronder wat dat inhoudt."
 
-#: ../qml/AppDetailsPage.qml.in:477
+#: ../qml/AppDetailsPage.qml.in:491
 msgid "This app has access to restricted system data, see below for details."
 msgstr ""
 "Deze app heeft toegang tot afgeschermde systeemgegevens - bekijk hieronder "
 "wat dat inhoudt."
 
-#: ../qml/AppDetailsPage.qml.in:502
+#: ../qml/AppDetailsPage.qml.in:516
 msgid "Description"
 msgstr "Beschrijving"
 
 #. TRANSLATORS: Title of the changelog section
-#: ../qml/AppDetailsPage.qml.in:540
+#: ../qml/AppDetailsPage.qml.in:554
 msgid "What's New"
 msgstr "Wijzigingslog"
 
-#: ../qml/AppDetailsPage.qml.in:559
+#: ../qml/AppDetailsPage.qml.in:573
 msgid "Packager/Publisher"
 msgstr "Pakketbeheerder/Uitgever"
 
-#: ../qml/AppDetailsPage.qml.in:568 ../qml/AppLocalDetailsPage.qml.in:150
+#: ../qml/AppDetailsPage.qml.in:582 ../qml/AppLocalDetailsPage.qml.in:168
 msgid "Installed version"
 msgstr "Geïnstalleerde versie"
 
-#: ../qml/AppDetailsPage.qml.in:578
+#: ../qml/AppDetailsPage.qml.in:592
 msgid "Latest available version"
 msgstr "Nieuwste beschikbare versie"
 
-#: ../qml/AppDetailsPage.qml.in:587
+#: ../qml/AppDetailsPage.qml.in:603
 msgid "First released"
 msgstr "Eerste publicatie"
 
-#: ../qml/AppDetailsPage.qml.in:598
+#: ../qml/AppDetailsPage.qml.in:614
 msgid "Downloads of the latest version"
 msgstr "Aantal downloads van nieuwste versie"
 
-#: ../qml/AppDetailsPage.qml.in:607
+#: ../qml/AppDetailsPage.qml.in:624
 msgid "Total downloads"
 msgstr "Totaal aantal downloads"
 
-#: ../qml/AppDetailsPage.qml.in:616
+#: ../qml/AppDetailsPage.qml.in:633
 msgid "License"
 msgstr "Licentie"
 
-#: ../qml/AppDetailsPage.qml.in:617
+#: ../qml/AppDetailsPage.qml.in:634
 msgid "N/A"
 msgstr "N.v.t."
 
-#: ../qml/AppDetailsPage.qml.in:629 ../qml/SettingsPage.qml.in:249
+#: ../qml/AppDetailsPage.qml.in:646 ../qml/SettingsPage.qml.in:187
 msgid "Source Code"
 msgstr "Broncode"
 
-#: ../qml/AppDetailsPage.qml.in:642
+#: ../qml/AppDetailsPage.qml.in:659
 msgid "Get support for this app"
 msgstr "Ondersteuning bij deze app"
 
-#: ../qml/AppDetailsPage.qml.in:655
+#: ../qml/AppDetailsPage.qml.in:672
 msgid "Donate to support this app"
 msgstr "Doneer om de ontwikkeling van deze app te steunen"
 
-#: ../qml/AppDetailsPage.qml.in:668
+#: ../qml/AppDetailsPage.qml.in:685
 msgid "Help translate this app"
 msgstr "Helpen met vertalen"
 
 #. TRANSLATORS: This is the button that shows a list of all the packages from the same publisher. %1 is the name of the publisher.
-#: ../qml/AppDetailsPage.qml.in:685
+#: ../qml/AppDetailsPage.qml.in:701
 msgid "More from %1"
 msgstr "Meer apps van %1"
 
 #. TRANSLATORS: This is the button that shows a list of all the other packages in the same category. %1 is the name of the category.
-#: ../qml/AppDetailsPage.qml.in:700
+#: ../qml/AppDetailsPage.qml.in:715
 msgid "Other apps in %1"
 msgstr "Overige apps in %1"
 
-#: ../qml/AppDetailsPage.qml.in:711
+#: ../qml/AppDetailsPage.qml.in:726
 msgid "Package contents"
 msgstr "Pakketinhoud"
 
-#: ../qml/AppDetailsPage.qml.in:798
+#: ../qml/AppDetailsPage.qml.in:814
 msgid "Permissions"
 msgstr "Bevoegdheden"
 
-#: ../qml/AppDetailsPage.qml.in:803
+#: ../qml/AppDetailsPage.qml.in:819
 msgid "Accounts"
 msgstr "Accounts"
 
-#: ../qml/AppDetailsPage.qml.in:804
+#: ../qml/AppDetailsPage.qml.in:820
 msgid "Audio"
 msgstr "Audio"
 
-#: ../qml/AppDetailsPage.qml.in:805
+#: ../qml/AppDetailsPage.qml.in:821
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: ../qml/AppDetailsPage.qml.in:806
+#: ../qml/AppDetailsPage.qml.in:822
 msgid "Calendar"
 msgstr "Agenda"
 
-#: ../qml/AppDetailsPage.qml.in:807
+#: ../qml/AppDetailsPage.qml.in:823
 msgid "Camera"
 msgstr "Camera"
 
-#: ../qml/AppDetailsPage.qml.in:808
+#: ../qml/AppDetailsPage.qml.in:824
 msgid "Connectivity"
 msgstr "Internetverbinding"
 
-#: ../qml/AppDetailsPage.qml.in:809
+#: ../qml/AppDetailsPage.qml.in:825
 msgid "Contacts"
 msgstr "Contactpersonen"
 
-#: ../qml/AppDetailsPage.qml.in:810
+#: ../qml/AppDetailsPage.qml.in:826
 msgid "Content Exchange Source"
 msgstr "Inhoudsuitwisselingsbron"
 
-#: ../qml/AppDetailsPage.qml.in:811
+#: ../qml/AppDetailsPage.qml.in:827
 msgid "Content Exchange"
 msgstr "Inhoudsuitwisseling"
 
-#: ../qml/AppDetailsPage.qml.in:812
+#: ../qml/AppDetailsPage.qml.in:828
 msgid "Debug"
 msgstr "Foutopsporing"
 
-#: ../qml/AppDetailsPage.qml.in:813
+#: ../qml/AppDetailsPage.qml.in:829
 msgid "History"
 msgstr "Geschiedenis"
 
-#: ../qml/AppDetailsPage.qml.in:814
+#: ../qml/AppDetailsPage.qml.in:830
 msgid "In App Purchases"
 msgstr "In-appaankopen"
 
-#: ../qml/AppDetailsPage.qml.in:815
+#: ../qml/AppDetailsPage.qml.in:831
 msgid "Keep Display On"
 msgstr "Scherm ingeschakeld houden"
 
-#: ../qml/AppDetailsPage.qml.in:816
+#: ../qml/AppDetailsPage.qml.in:832
 msgid "Location"
 msgstr "Locatie"
 
-#: ../qml/AppDetailsPage.qml.in:817
+#: ../qml/AppDetailsPage.qml.in:833
 msgid "Microphone"
 msgstr "Microfoon"
 
-#: ../qml/AppDetailsPage.qml.in:818
+#: ../qml/AppDetailsPage.qml.in:834
 msgid "Read Music Files"
 msgstr "Muziekbestanden uitlezen"
 
-#: ../qml/AppDetailsPage.qml.in:819
+#: ../qml/AppDetailsPage.qml.in:835
 msgid "Music Files"
 msgstr "Muziekbestanden"
 
-#: ../qml/AppDetailsPage.qml.in:820
+#: ../qml/AppDetailsPage.qml.in:836
 msgid "Networking"
 msgstr "Netwerk en internet"
 
-#: ../qml/AppDetailsPage.qml.in:821
+#: ../qml/AppDetailsPage.qml.in:837
 msgid "Read Picture Files"
 msgstr "Afbeeldingen uitlezen"
 
-#: ../qml/AppDetailsPage.qml.in:822
+#: ../qml/AppDetailsPage.qml.in:838
 msgid "Picture Files"
 msgstr "Afbeeldingen"
 
-#: ../qml/AppDetailsPage.qml.in:823
+#: ../qml/AppDetailsPage.qml.in:839
 msgid "Push Notifications"
 msgstr "Pushmeldingen"
 
-#: ../qml/AppDetailsPage.qml.in:824
+#: ../qml/AppDetailsPage.qml.in:840
 msgid "Sensors"
 msgstr "Sensoren"
 
-#: ../qml/AppDetailsPage.qml.in:825
+#: ../qml/AppDetailsPage.qml.in:841
 msgid "User Metrics"
 msgstr "Gebruikersstatistieken"
 
-#: ../qml/AppDetailsPage.qml.in:826
+#: ../qml/AppDetailsPage.qml.in:842
 msgid "Read Video Files"
 msgstr "Videobestanden uitlezen"
 
-#: ../qml/AppDetailsPage.qml.in:827
+#: ../qml/AppDetailsPage.qml.in:843
 msgid "Video Files"
 msgstr "Videobestanden"
 
-#: ../qml/AppDetailsPage.qml.in:828
+#: ../qml/AppDetailsPage.qml.in:844
 msgid "Video"
 msgstr "Video"
 
-#: ../qml/AppDetailsPage.qml.in:829
+#: ../qml/AppDetailsPage.qml.in:845
 msgid "Webview"
 msgstr "Webweergave"
 
-#: ../qml/AppDetailsPage.qml.in:830 ../qml/AppDetailsPage.qml.in:838
+#: ../qml/AppDetailsPage.qml.in:846 ../qml/AppDetailsPage.qml.in:854
 msgid "Unknown"
 msgstr "Onbekend"
 
-#: ../qml/AppDetailsPage.qml.in:834
+#: ../qml/AppDetailsPage.qml.in:850
 msgid "Full System Access"
 msgstr "Onbeperkte systeemtoegang"
 
 #. TRANSLATORS: this will show when an app doesn't need any special permissions
-#: ../qml/AppDetailsPage.qml.in:843
+#: ../qml/AppDetailsPage.qml.in:859
 msgid "none required"
 msgstr "geen vereiste"
 
-#: ../qml/AppDetailsPage.qml.in:879
+#: ../qml/AppDetailsPage.qml.in:895
 msgid "Read paths"
 msgstr "Leeslocaties"
 
-#: ../qml/AppDetailsPage.qml.in:896
+#: ../qml/AppDetailsPage.qml.in:912
 msgid "Write paths"
 msgstr "Schrijflocaties"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in GB
-#: ../qml/AppDetailsPage.qml.in:971
+#: ../qml/AppDetailsPage.qml.in:998
 msgid "%1 GB"
 msgstr "%1 GB"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in MB
-#: ../qml/AppDetailsPage.qml.in:976
+#: ../qml/AppDetailsPage.qml.in:1003
 msgid "%1 MB"
 msgstr "%1 MB"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in kB
-#: ../qml/AppDetailsPage.qml.in:981
+#: ../qml/AppDetailsPage.qml.in:1008
 msgid "%1 kB"
 msgstr "%1 kB"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in bytes
-#: ../qml/AppDetailsPage.qml.in:984
+#: ../qml/AppDetailsPage.qml.in:1011
 msgid "%1 bytes"
 msgstr "%1 bytes"
 
-#: ../qml/AppLocalDetailsPage.qml.in:130
+#: ../qml/AppLocalDetailsPage.qml.in:148
 msgid "This app could not be found in the OpenStore"
 msgstr "Deze app is niet beschikbaar in de OpenStore"
 
-#: ../qml/AppLocalDetailsPage.qml.in:133
+#: ../qml/AppLocalDetailsPage.qml.in:151
 msgid ""
 "You are currently offline and the app details could not be fetched from the "
 "OpenStore"
@@ -348,16 +358,6 @@ msgstr "Categorieën"
 #: ../qml/CategoriesPage.qml.in:84
 msgid "Nothing to see here yet!"
 msgstr "Hier is nog niks te vinden!"
-
-#: ../qml/Components/BottomEdgePageStack.qml.in:102
-msgid "Back"
-msgstr "Terug"
-
-#: ../qml/Components/BottomEdgePageStack.qml.in:102
-#: ../qml/Components/ReviewPreview.qml.in:103
-#: ../qml/Components/ReviewPreview.qml.in:117
-msgid "Close"
-msgstr "Sluiten"
 
 #: ../qml/Components/ContentRating.qml.in:27
 msgid "Cartoon Violence"
@@ -731,11 +731,16 @@ msgstr ""
 "Ingediend met behulp van de <a href=\"https://hughsie.github.io/oars/\">Open "
 "Age Rating Service</a>"
 
-#: ../qml/Components/HeaderMain.qml.in:27 ../qml/SettingsPage.qml.in:29
+#: ../qml/Components/DesktopSidebar.qml.in:95 ../qml/DiscoverPage.qml.in:197
+#: ../qml/DiscoverPage.qml.in:198 ../qml/InstalledAppsPage.qml.in:104
+msgid "Installed Apps"
+msgstr "Geïnstalleerde apps"
+
+#: ../qml/Components/HeaderMain.qml.in:27 ../qml/SettingsPage.qml.in:31
 msgid "Settings"
 msgstr "Instellingen"
 
-#: ../qml/Components/HeaderMain.qml.in:40 ../qml/SearchPage.qml.in:35
+#: ../qml/Components/HeaderMain.qml.in:37 ../qml/SearchPage.qml.in:35
 msgid "Search"
 msgstr "Zoeken"
 
@@ -772,17 +777,17 @@ msgstr "Push-helper"
 msgid "Accounts provider"
 msgstr "Accountleverancier"
 
-#: ../qml/Components/PackageListItem.qml.in:48
-#: ../qml/Components/PackageTile.qml.in:93
-#: ../qml/Dialogs/FilterDialog.qml.in:155
+#: ../qml/Components/PackageListItem.qml.in:49
+#: ../qml/Components/PackageTile.qml.in:108
+#: ../qml/Dialogs/FilterDialog.qml.in:162
 msgid "Snap"
 msgstr "Snap"
 
-#: ../qml/Components/PackageTile.qml.in:105
+#: ../qml/Components/PackageTile.qml.in:120
 msgid "Update available"
 msgstr "Update beschikbaar"
 
-#: ../qml/Components/PackageTile.qml.in:107
+#: ../qml/Components/PackageTile.qml.in:122
 msgid "✓ Installed"
 msgstr "✓ Geïnstalleerd"
 
@@ -793,6 +798,12 @@ msgstr "Er is iets misgegaan…"
 #: ../qml/Components/ReviewPreview.qml.in:99
 msgid "Error Posting Review"
 msgstr "De recensie kan niet worden geplaatst"
+
+#: ../qml/Components/ReviewPreview.qml.in:103
+#: ../qml/Components/ReviewPreview.qml.in:117
+#: ../qml/Dialogs/SystemUpdatesDialog.qml.in:50
+msgid "Close"
+msgstr "Sluiten"
 
 #: ../qml/Components/ReviewPreview.qml.in:113
 msgid "Review Posted Correctly"
@@ -823,167 +834,158 @@ msgid "Submit"
 msgstr "Publiceren"
 
 #: ../qml/Components/ReviewPreview.qml.in:220
-#: ../qml/Dialogs/FilterDialog.qml.in:201
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:61
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:55
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:46
-#: ../qml/Dialogs/UninstallDialog.qml.in:42
+#: ../qml/Dialogs/FilterDialog.qml.in:208
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:58
+#: ../qml/Dialogs/SignOutDialog.qml.in:39
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:53
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:44
+#: ../qml/Dialogs/UninstallDialog.qml.in:40
 msgid "Cancel"
 msgstr "Annuleren"
 
-#: ../qml/Components/ReviewPreview.qml.in:244
+#: ../qml/Components/ReviewPreview.qml.in:247
+#: ../qml/Components/ReviewPreview.qml.in:294
 msgid "%1 review. "
 msgid_plural "%1 reviews. "
 msgstr[0] "%1 recensie. "
 msgstr[1] "%1 recensies. "
 
-#: ../qml/Components/ReviewPreview.qml.in:252
+#: ../qml/Components/ReviewPreview.qml.in:255
 msgid "Edit Review"
 msgstr "Recensie bewerken"
 
-#: ../qml/Components/ReviewPreview.qml.in:255
+#: ../qml/Components/ReviewPreview.qml.in:258
 msgid "Review app"
 msgstr "Recensie plaatsen"
 
-#: ../qml/Components/ReviewPreview.qml.in:258
+#: ../qml/Components/ReviewPreview.qml.in:261
 msgid "Sign in to review this app"
 msgstr "Log in om een recensie te plaatsen."
 
-#: ../qml/Components/ReviewPreview.qml.in:261
+#: ../qml/Components/ReviewPreview.qml.in:264
 msgid "Install this app to review it"
 msgstr "Installeer om een recensie te kunnen plaatsen."
 
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:26
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:26
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:25
-msgid "Warning"
-msgstr "Waarschuwing"
+#: ../qml/Components/ReviewPreview.qml.in:298
+#, fuzzy
+#| msgid "%1 review. "
+#| msgid_plural "%1 reviews. "
+msgid "No reviews yet"
+msgstr "%1 recensie. "
 
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:35
-msgid ""
-"You are currently using a non-standard domain for the OpenStore. This is a "
-"development feature. The domain you are using is:"
-msgstr ""
-"Op dit moment maak je gebruik van een niet-standaard domein voor OpenStore. "
-"Dit is een ontwikkelaarsfunctie. Het gebruikte domein is:"
-
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:49
-msgid "Are you sure you want to continue?"
-msgstr "Weet je zeker dat je wilt doorgaan?"
-
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:53
-msgid "Yes, I know what I'm doing"
-msgstr "Ja, ik weet wat ik doe"
-
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:61
-msgid "Get me out of here!"
-msgstr "Nee, haal me hier weg!"
-
-#: ../qml/Dialogs/DonationDialog.qml.in:25
+#: ../qml/Dialogs/DonationDialog.qml.in:23
 msgid "Donating"
 msgstr "Doneren"
 
-#: ../qml/Dialogs/DonationDialog.qml.in:26
+#: ../qml/Dialogs/DonationDialog.qml.in:24
 msgid "Would you like to support this app with a donation to the developer?"
 msgstr ""
 "Wil je de ontwikkeling van deze app steunen door te doneren aan de "
 "ontwikkelaar?"
 
-#: ../qml/Dialogs/DonationDialog.qml.in:32
+#: ../qml/Dialogs/DonationDialog.qml.in:30
 msgid "Donate now"
 msgstr "Doneren"
 
-#: ../qml/Dialogs/DonationDialog.qml.in:40
+#: ../qml/Dialogs/DonationDialog.qml.in:38
 msgid "Maybe later"
 msgstr "Misschien later"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:27
+#: ../qml/Dialogs/FilterDialog.qml.in:24
 msgid "Filters and Sorting"
 msgstr "Filteren en sorteren"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:40
+#: ../qml/Dialogs/FilterDialog.qml.in:37
 msgid "Sort By"
 msgstr "Sorteren op"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:47 ../qml/Dialogs/FilterDialog.qml.in:67
+#: ../qml/Dialogs/FilterDialog.qml.in:44 ../qml/Dialogs/FilterDialog.qml.in:72
 msgid "Relevance"
 msgstr "Relevantie"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:48
+#: ../qml/Dialogs/FilterDialog.qml.in:47
 msgid "Most Popular"
 msgstr "Populairst"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:49
+#: ../qml/Dialogs/FilterDialog.qml.in:48
 msgid "Least Popular"
 msgstr "Minst populair"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:50
+#: ../qml/Dialogs/FilterDialog.qml.in:51
 msgid "Title (A-Z)"
 msgstr "Titel (A–Z)"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:51
+#: ../qml/Dialogs/FilterDialog.qml.in:52
 msgid "Title (Z-A)"
 msgstr "Titel (Z–A)"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:52
+#: ../qml/Dialogs/FilterDialog.qml.in:55
 msgid "Newest"
 msgstr "Nieuwste"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:53
+#: ../qml/Dialogs/FilterDialog.qml.in:56
 msgid "Oldest"
 msgstr "Oudste"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:54
+#: ../qml/Dialogs/FilterDialog.qml.in:59
 msgid "Latest Update"
 msgstr "Recentste update"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:55
+#: ../qml/Dialogs/FilterDialog.qml.in:60
 msgid "Oldest Update"
 msgstr "Oudste update"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:95
+#: ../qml/Dialogs/FilterDialog.qml.in:100
 msgid "Type"
 msgstr "Soort app"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:102
-#: ../qml/Dialogs/FilterDialog.qml.in:117
+#: ../qml/Dialogs/FilterDialog.qml.in:108
+#: ../qml/Dialogs/FilterDialog.qml.in:123
 msgid "All Types"
 msgstr "Alle soorten"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:103
+#: ../qml/Dialogs/FilterDialog.qml.in:109
 msgid "Apps"
 msgstr "Apps"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:104
+#: ../qml/Dialogs/FilterDialog.qml.in:110
 msgid "Bookmarks"
 msgstr "Bladwijzers"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:105
+#: ../qml/Dialogs/FilterDialog.qml.in:111
 msgid "Web Apps"
 msgstr "Webapps"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:145
+#: ../qml/Dialogs/FilterDialog.qml.in:152
 msgid "Package Type"
 msgstr "Soort pakket"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:153
-#: ../qml/Dialogs/FilterDialog.qml.in:167
+#: ../qml/Dialogs/FilterDialog.qml.in:160
+#: ../qml/Dialogs/FilterDialog.qml.in:174
 msgid "All"
 msgstr "Alles"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:154
+#: ../qml/Dialogs/FilterDialog.qml.in:161
 msgid "Click"
 msgstr "Click"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:193
+#: ../qml/Dialogs/FilterDialog.qml.in:200
 msgid "Apply"
 msgstr "Toepassen"
 
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:27
+#: ../qml/Dialogs/IndexSetupDialog.qml.in:24
+msgid "Setting up the app catalog"
+msgstr ""
+
+#: ../qml/Dialogs/IndexSetupDialog.qml.in:76
+msgid "Retry"
+msgstr ""
+
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:24
 msgid "Install unknown app?"
 msgstr "Onbekende app installeren?"
 
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:28
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:25
 msgid ""
 "Do you want to install the unknown app %1? Installing apps from outside the "
 "OpenStore is not recommended and can potentially harm your system. Only "
@@ -993,16 +995,47 @@ msgstr ""
 "leiden tot systeembeschadiging. Installeer zulke apps alléén als de bron "
 "100% betrouwbaar is. Weet je zeker dat je ‘%1’ wilt installeren?"
 
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:51
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:37
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:48
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:35
 msgid "I understand the risks"
 msgstr "Ik begrijp en neem het risico"
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:26
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:29
+msgid "Installation failed"
+msgstr "Installatie mislukt"
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:29
+#, fuzzy
+#| msgid "Remove"
+msgid "Removal failed"
+msgstr "Verwijderen"
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:33
+msgid "The package could not be removed."
+msgstr ""
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:35
+msgid "The package could not be downloaded."
+msgstr ""
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:37
+#, fuzzy
+#| msgid ""
+#| "The package could not be installed. Make sure it is a valid click package."
+msgid "The package could not be installed."
+msgstr ""
+"Dit pakket kan niet worden geïnstalleerd. Zorg voor een geldig click-pakket."
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:44 ../qml/Main.qml.in:432
+#: ../qml/Main.qml.in:447
+msgid "OK"
+msgstr "Oké"
+
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:23
 msgid "Review confirmation"
 msgstr "Bevestigen"
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:27
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:24
 msgid ""
 "Would you like to contact the publisher or file a bug instead? By opening a "
 "discussion with the developer(s) you could be helping to improve this app."
@@ -1010,15 +1043,29 @@ msgstr ""
 "Wil je contact opnemen met de uitgever of een bug melden? Door het gesprek "
 "met de ontwikkelaar(s) aan te gaan, help je om de app beter te maken."
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:37
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:34
 msgid "Get support"
 msgstr "Ondersteuning verkrijgen"
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:47
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:44
 msgid "Post my review"
 msgstr "Recensie plaatsen"
 
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:27
+#: ../qml/Dialogs/SignOutDialog.qml.in:23
+#: ../qml/Dialogs/SignOutDialog.qml.in:30 ../qml/SettingsPage.qml.in:103
+msgid "Sign Out"
+msgstr "Uitloggen"
+
+#: ../qml/Dialogs/SignOutDialog.qml.in:24
+msgid "Do you want to Sign Out of your OpenStore account?"
+msgstr ""
+
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:24
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:23
+msgid "Warning"
+msgstr "Waarschuwing"
+
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:25
 msgid ""
 "Not all snaps were designed with Ubuntu Touch in mind and might not work "
 "well."
@@ -1026,15 +1073,26 @@ msgstr ""
 "Let op: niet alle snaps zijn specifiek voor Ubuntu Touch gemaakt. Houd er "
 "dus rekening mee dat sommige apps minder goed kunnen werken."
 
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:39
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:37
 msgid "Don't show this warning again"
 msgstr "Niet meer tonen"
 
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:43
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:41
 msgid "I understand"
 msgstr "Ik begrijp het"
 
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:30
+#. TRANSLATORS: %1 is the number of library and tool updates
+#: ../qml/Dialogs/SystemUpdatesDialog.qml.in:24
+#, fuzzy
+#| msgid "Available updates (%1)"
+msgid "Library and tool updates (%1)"
+msgstr "%1 beschikbare updates"
+
+#: ../qml/Dialogs/SystemUpdatesDialog.qml.in:25
+msgid "These will be updated along with your apps when you choose Update all."
+msgstr ""
+
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:28
 msgid ""
 "This app has access to restricted parts of the system and all of your data. "
 "It has the potential to break your system. The OpenStore maintainers have "
@@ -1047,7 +1105,7 @@ msgstr ""
 "verantwoordelijk voor eventuele schade aan je apparaat of gegevens door het "
 "gebruik van deze app."
 
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:31
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:29
 msgid ""
 "This app has access to restricted parts of the system and all of your data. "
 "It has the potential to break your system. While the OpenStore maintainers "
@@ -1061,42 +1119,41 @@ msgstr ""
 "verantwoordelijk voor eventuele schade aan je apparaat of gegevens door het "
 "gebruik van deze app."
 
-#: ../qml/Dialogs/UninstallDialog.qml.in:25
+#: ../qml/Dialogs/UninstallDialog.qml.in:23
 msgid "Remove package"
 msgstr "App verwijderen"
 
-#: ../qml/Dialogs/UninstallDialog.qml.in:26
+#: ../qml/Dialogs/UninstallDialog.qml.in:24
 msgid "Do you want to remove %1?"
 msgstr "Wil je %1 verwijderen?"
 
-#: ../qml/DiscoverPage.qml.in:40
+#: ../qml/DiscoverPage.qml.in:52
+msgid "Discover"
+msgstr "Ontdekken"
+
+#: ../qml/DiscoverPage.qml.in:52
 msgid "OpenStore"
 msgstr "OpenStore"
 
-#: ../qml/DiscoverPage.qml.in:76
+#: ../qml/DiscoverPage.qml.in:88
 msgid "by %1"
 msgstr "van %1"
 
-#: ../qml/DiscoverPage.qml.in:130
+#: ../qml/DiscoverPage.qml.in:148
 msgid "You are currently offline"
 msgstr "Er is geen internetverbinding"
 
-#: ../qml/DiscoverPage.qml.in:146
+#: ../qml/DiscoverPage.qml.in:164
 msgid "OpenStore update available"
 msgstr "OpenStore-update beschikbaar"
 
-#: ../qml/DiscoverPage.qml.in:176
+#: ../qml/DiscoverPage.qml.in:197
 msgid " (%1 update available)"
 msgid_plural " (%1 updates available)"
 msgstr[0] " (%1 update beschikbaar)"
 msgstr[1] " (%1 updates beschikbaar)"
 
-#: ../qml/DiscoverPage.qml.in:176 ../qml/DiscoverPage.qml.in:177
-#: ../qml/InstalledAppsPage.qml.in:52
-msgid "Installed Apps"
-msgstr "Geïnstalleerde apps"
-
-#: ../qml/DiscoverPage.qml.in:201
+#: ../qml/DiscoverPage.qml.in:224
 msgid "Browse Apps by Category"
 msgstr "Categorieën doorbladeren"
 
@@ -1116,27 +1173,28 @@ msgstr "Er is nog geen app uitgebracht in deze categorie."
 msgid "Try with a different search."
 msgstr "Probeer een andere zoekopdracht."
 
-#. TRANSLATORS: %1 is the number of installed click apps
-#: ../qml/InstalledAppsPage.qml.in:80
-msgid "Installed apps (%1)"
-msgstr "%1 geïnstalleerde apps"
-
-#. TRANSLATORS: %1 is the number of available app updates
-#: ../qml/InstalledAppsPage.qml.in:84
+#. TRANSLATORS: %1 is the number of available updates
+#: ../qml/InstalledAppsPage.qml.in:125
 msgid "Available updates (%1)"
 msgstr "%1 beschikbare updates"
 
-#. TRANSLATORS: %1 is the number of installed snap apps
-#: ../qml/InstalledAppsPage.qml.in:88
-msgid "Installed Snap apps (%1)"
-msgstr "%1 geïnstalleerde snapapps"
+#: ../qml/InstalledAppsPage.qml.in:126
+msgid "Update all"
+msgstr "Alles bijwerken"
+
+#. TRANSLATORS: %1 is the number of library and tool updates
+#: ../qml/InstalledAppsPage.qml.in:157
+msgid "%1 library and tool update"
+msgid_plural "%1 library and tool updates"
+msgstr[0] ""
+msgstr[1] ""
 
 #. TRANSLATORS: %1 is the number of apps that can be downgraded
-#: ../qml/InstalledAppsPage.qml.in:92
+#: ../qml/InstalledAppsPage.qml.in:194
 msgid "Stable version available (%1)"
 msgstr "%1 beschikbare stabiele versies"
 
-#: ../qml/InstalledAppsPage.qml.in:95
+#: ../qml/InstalledAppsPage.qml.in:195
 msgid ""
 "The installed versions of these apps did not come from the OpenStore but a "
 "stable version is available."
@@ -1144,82 +1202,45 @@ msgstr ""
 "De geïnstalleerde versie van deze app is niet afkomstig uit OpenStore, maar "
 "er is een stabiele versie beschikbaar."
 
-#: ../qml/InstalledAppsPage.qml.in:96
-msgid "Update all"
-msgstr "Alles bijwerken"
+#. TRANSLATORS: %1 is the number of installed click apps
+#: ../qml/InstalledAppsPage.qml.in:210
+msgid "Installed apps (%1)"
+msgstr "%1 geïnstalleerde apps"
 
-#: ../qml/InstalledAppsPage.qml.in:207
+#. TRANSLATORS: %1 is the number of installed snap apps
+#: ../qml/InstalledAppsPage.qml.in:225
+msgid "Installed Snap apps (%1)"
+msgstr "%1 geïnstalleerde snapapps"
+
+#: ../qml/InstalledAppsPage.qml.in:330
 msgid "No apps found"
 msgstr "Geen apps gevonden"
 
-#: ../qml/InstalledAppsPage.qml.in:208
+#: ../qml/InstalledAppsPage.qml.in:331
 msgid "No app has been installed from OpenStore yet."
 msgstr "Je hebt nog geen apps geïnstalleerd via OpenStore."
 
-#: ../qml/Main.qml.in:338 ../qml/SearchPage.qml.in:55
+#: ../qml/Main.qml.in:371 ../qml/SearchPage.qml.in:59
 msgid "Filters"
 msgstr "Filters"
 
-#: ../qml/Main.qml.in:387
+#: ../qml/Main.qml.in:428
 msgid "App installed"
 msgstr "App geïnstalleerd"
 
-#: ../qml/Main.qml.in:388
+#: ../qml/Main.qml.in:429
 msgid "The app has been installed successfully."
 msgstr "De app is geïnstalleerd."
 
-#: ../qml/Main.qml.in:391 ../qml/Main.qml.in:404 ../qml/Main.qml.in:419
-msgid "OK"
-msgstr "Oké"
-
-#: ../qml/Main.qml.in:400
-msgid "Installation failed"
-msgstr "Installatie mislukt"
-
-#: ../qml/Main.qml.in:401
-msgid ""
-"The package could not be installed. Make sure it is a valid click package."
-msgstr ""
-"Dit pakket kan niet worden geïnstalleerd. Zorg voor een geldig click-pakket."
-
-#: ../qml/Main.qml.in:415
+#: ../qml/Main.qml.in:443
 msgid "Installation failed (Error %1)"
 msgstr "Installatie mislukt (fout %1)"
 
-#: ../qml/SearchPage.qml.in:48
-msgid "Search in OpenStore..."
-msgstr "OpenStore doorzoeken…"
-
-#: ../qml/SettingsPage.qml.in:113
-msgid "OpenStore Account"
-msgstr "OpenStore-account"
-
-#: ../qml/SettingsPage.qml.in:121 ../qml/SignInPage.qt5.qml.in:31
-#: ../qml/SignInPage.qt6.qml.in:31
-msgid "Sign In"
-msgstr "Inloggen"
-
-#: ../qml/SettingsPage.qml.in:138
-msgid "Sign Out"
-msgstr "Uitloggen"
-
-#: ../qml/SettingsPage.qml.in:166
-msgid "General"
-msgstr "Algemeen"
-
-#: ../qml/SettingsPage.qml.in:172
-msgid "Enable snap support"
-msgstr "Snapondersteuning inschakelen"
-
-#: ../qml/SettingsPage.qml.in:190
-msgid "Only show Lomiri-compatible snaps"
-msgstr "Alleen voor Lomiri geschikte snaps tonen"
-
-#: ../qml/SettingsPage.qml.in:207
+#: ../qml/NsfwSetting.qml.in:28
 msgid "Hide adult-oriented content"
 msgstr "Volwassen inhoud verbergen"
 
-#: ../qml/SettingsPage.qml.in:217
+#: ../qml/NsfwSetting.qml.in:38
 msgid ""
 "By typing your password you take full responsibility for showing NSFW "
 "content."
@@ -1227,21 +1248,82 @@ msgstr ""
 "Door je wachtwoord in te voeren, neem je volledige verantwoordelijkheid voor "
 "het tonen van volwassen inhoud."
 
-#: ../qml/SettingsPage.qml.in:242
+#: ../qml/SearchPage.qml.in:51
+msgid "Search in OpenStore..."
+msgstr "OpenStore doorzoeken…"
+
+#: ../qml/SettingsPage.qml.in:78
+msgid "OpenStore Account (optional, for leaving reviews)"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:86 ../qml/SignInPage.qt5.qml.in:31
+#: ../qml/SignInPage.qt6.qml.in:31
+msgid "Sign In"
+msgstr "Inloggen"
+
+#: ../qml/SettingsPage.qml.in:116
+msgid "General"
+msgstr "Algemeen"
+
+#: ../qml/SettingsPage.qml.in:123
+msgid "Enable snap support"
+msgstr "Snapondersteuning inschakelen"
+
+#: ../qml/SettingsPage.qml.in:141
+msgid "Only show Lomiri-compatible snaps"
+msgstr "Alleen voor Lomiri geschikte snaps tonen"
+
+#: ../qml/SettingsPage.qml.in:159
+#, fuzzy
+#| msgid "Source Code"
+msgid "Sources"
+msgstr "Broncode"
+
+#: ../qml/SettingsPage.qml.in:167
+msgid "Refresh catalog"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:172
 msgid "About OpenStore"
 msgstr "Over OpenStore"
 
-#: ../qml/SettingsPage.qml.in:258
+#: ../qml/SettingsPage.qml.in:178
+msgid "API server"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:196
 msgid "Report an issue"
 msgstr "Probleem melden"
 
-#: ../qml/SettingsPage.qml.in:267
+#: ../qml/SettingsPage.qml.in:205
 msgid "Additional Icons by"
 msgstr "Aanvullende pictogrammen van"
 
 #: openstore.desktop.in.h:1
 msgid "software;apps;applications;programs;store;market;play;click;discover;install;"
 msgstr "software;apps;applicaties;programma's;toepassingen;winkel;markt;spelen;click;ontdekken;installeren;"
+
+#~ msgid "Back"
+#~ msgstr "Terug"
+
+#~ msgid ""
+#~ "You are currently using a non-standard domain for the OpenStore. This is "
+#~ "a development feature. The domain you are using is:"
+#~ msgstr ""
+#~ "Op dit moment maak je gebruik van een niet-standaard domein voor "
+#~ "OpenStore. Dit is een ontwikkelaarsfunctie. Het gebruikte domein is:"
+
+#~ msgid "Are you sure you want to continue?"
+#~ msgstr "Weet je zeker dat je wilt doorgaan?"
+
+#~ msgid "Yes, I know what I'm doing"
+#~ msgstr "Ja, ik weet wat ik doe"
+
+#~ msgid "Get me out of here!"
+#~ msgstr "Nee, haal me hier weg!"
+
+#~ msgid "OpenStore Account"
+#~ msgstr "OpenStore-account"
 
 #~ msgid "Parental control"
 #~ msgstr "Ouderlijk toezicht"
@@ -1287,9 +1369,6 @@ msgstr "software;apps;applicaties;programma's;toepassingen;winkel;markt;spelen;c
 
 #~ msgid "Pick"
 #~ msgstr "Kiezen"
-
-#~ msgid "Discover"
-#~ msgstr "Ontdekken"
 
 #~ msgid "Update OpenStore now!"
 #~ msgstr "Werk OpenStore nu bij!"

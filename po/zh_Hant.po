@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-22 12:41+0000\n"
+"POT-Creation-Date: 2026-12-14 04:08+0000\n"
 "PO-Revision-Date: 2024-07-03 05:09+0000\n"
 "Last-Translator: hugoalh <hugoalh@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Chinese (Traditional) <https://hosted.weblate.org/projects/"
-"open-store-io/openstore-app/zh_Hant/>\n"
+"Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
+"projects/open-store-io/openstore-app/zh_Hant/>\n"
 "Language: zh_Hant\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,40 +19,49 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.7-dev\n"
 
-#: ../qml/AppDetailsPage.qml.in:120 ../qml/AppLocalDetailsPage.qml.in:35
+#: ../qml/AppDetailsPage.qml.in:128 ../qml/AppLocalDetailsPage.qml.in:35
 msgid "App details"
 msgstr "應用程式詳細資訊"
 
-#: ../qml/AppDetailsPage.qml.in:127 ../qml/AppDetailsPage.qml.in:449
+#: ../qml/AppDetailsPage.qml.in:135 ../qml/AppDetailsPage.qml.in:469
 #: ../qml/AppLocalDetailsPage.qml.in:42
-#: ../qml/Dialogs/UninstallDialog.qml.in:33
+#: ../qml/Dialogs/UninstallDialog.qml.in:31
 msgid "Remove"
 msgstr "移除"
 
-#: ../qml/AppDetailsPage.qml.in:170 ../qml/Components/PackageListItem.qml.in:34
-#: ../qml/Components/PackageTile.qml.in:79
+#: ../qml/AppDetailsPage.qml.in:176 ../qml/Components/PackageListItem.qml.in:35
+#: ../qml/Components/PackageTile.qml.in:94
 msgid "App"
 msgstr "應用程式"
 
-#: ../qml/AppDetailsPage.qml.in:171 ../qml/Components/PackageListItem.qml.in:35
-#: ../qml/Components/PackageTile.qml.in:80
+#: ../qml/AppDetailsPage.qml.in:177 ../qml/Components/PackageListItem.qml.in:36
+#: ../qml/Components/PackageTile.qml.in:95
 msgid "Bookmark"
 msgstr "書籤"
 
-#: ../qml/AppDetailsPage.qml.in:172 ../qml/Components/PackageListItem.qml.in:36
-#: ../qml/Components/PackageTile.qml.in:81
+#: ../qml/AppDetailsPage.qml.in:178 ../qml/Components/PackageListItem.qml.in:37
+#: ../qml/Components/PackageTile.qml.in:96
 msgid "Web App"
 msgstr "網路程式"
 
-#: ../qml/AppDetailsPage.qml.in:182
+#: ../qml/AppDetailsPage.qml.in:189
 msgid "Install Size: "
 msgstr "安裝大小： "
 
-#: ../qml/AppDetailsPage.qml.in:183
+#: ../qml/AppDetailsPage.qml.in:191
+msgid "plus dependencies"
+msgstr ""
+
+#: ../qml/AppDetailsPage.qml.in:193
+msgid "plus %1 dependency"
+msgid_plural "plus %1 dependencies"
+msgstr[0] ""
+
+#: ../qml/AppDetailsPage.qml.in:197
 msgid "Download Size: "
 msgstr "下載大小： "
 
-#: ../qml/AppDetailsPage.qml.in:257
+#: ../qml/AppDetailsPage.qml.in:271
 msgid ""
 "The installed version of this app doesn't come from the OpenStore server. "
 "You can install the latest stable update by tapping the button below."
@@ -60,274 +69,274 @@ msgstr ""
 "此應用程式的已安裝版本不是來自 OpenStore 的伺服器。 您可以點擊下面的按鈕安裝"
 "最新的穩定更新。"
 
-#: ../qml/AppDetailsPage.qml.in:274
+#: ../qml/AppDetailsPage.qml.in:288
 msgid "This is a Snap package provided by the Snapcraft Store"
 msgstr ""
 
-#: ../qml/AppDetailsPage.qml.in:303 ../qml/AppLocalDetailsPage.qml.in:116
+#: ../qml/AppDetailsPage.qml.in:317 ../qml/AppLocalDetailsPage.qml.in:128
 #: ../qml/Components/HighlightedApp.qml.in:117
 msgid "Open"
 msgstr "開啟"
 
-#: ../qml/AppDetailsPage.qml.in:324
+#: ../qml/AppDetailsPage.qml.in:345
 msgid "The OpenStore is installed!"
 msgstr "OpenStore已安裝！"
 
-#: ../qml/AppDetailsPage.qml.in:333
+#: ../qml/AppDetailsPage.qml.in:354
 msgid "Install stable version"
 msgstr "安裝穩定版本"
 
-#: ../qml/AppDetailsPage.qml.in:336
+#: ../qml/AppDetailsPage.qml.in:357
 msgid "Upgrade"
 msgstr "升級"
 
-#: ../qml/AppDetailsPage.qml.in:339
+#: ../qml/AppDetailsPage.qml.in:360
 msgid "Install"
 msgstr "安裝"
 
-#: ../qml/AppDetailsPage.qml.in:435
+#: ../qml/AppDetailsPage.qml.in:455
 msgid "This app is not compatible with your system."
 msgstr "此應用程式與您的系統不相容。"
 
-#: ../qml/AppDetailsPage.qml.in:474
+#: ../qml/AppDetailsPage.qml.in:488
 msgid ""
 "This app has access to restricted parts of the system and all of your data, "
 "see below for details."
 msgstr "此應用程式可能會存取受限制的系統以及您的所有數據，詳細內容請見下文。"
 
-#: ../qml/AppDetailsPage.qml.in:477
+#: ../qml/AppDetailsPage.qml.in:491
 msgid "This app has access to restricted system data, see below for details."
 msgstr "此應用程式可能會存取受限制的系統數據，詳細內容請見下文。"
 
-#: ../qml/AppDetailsPage.qml.in:502
+#: ../qml/AppDetailsPage.qml.in:516
 msgid "Description"
 msgstr "描述"
 
 #. TRANSLATORS: Title of the changelog section
-#: ../qml/AppDetailsPage.qml.in:540
+#: ../qml/AppDetailsPage.qml.in:554
 msgid "What's New"
 msgstr "甚麼是最新的"
 
-#: ../qml/AppDetailsPage.qml.in:559
+#: ../qml/AppDetailsPage.qml.in:573
 msgid "Packager/Publisher"
 msgstr "封裝者/發行者"
 
-#: ../qml/AppDetailsPage.qml.in:568 ../qml/AppLocalDetailsPage.qml.in:150
+#: ../qml/AppDetailsPage.qml.in:582 ../qml/AppLocalDetailsPage.qml.in:168
 msgid "Installed version"
 msgstr "已安裝的版本"
 
-#: ../qml/AppDetailsPage.qml.in:578
+#: ../qml/AppDetailsPage.qml.in:592
 msgid "Latest available version"
 msgstr "最新可用版本"
 
-#: ../qml/AppDetailsPage.qml.in:587
+#: ../qml/AppDetailsPage.qml.in:603
 msgid "First released"
 msgstr "最先發佈"
 
-#: ../qml/AppDetailsPage.qml.in:598
+#: ../qml/AppDetailsPage.qml.in:614
 msgid "Downloads of the latest version"
 msgstr "最新版本的下載"
 
-#: ../qml/AppDetailsPage.qml.in:607
+#: ../qml/AppDetailsPage.qml.in:624
 msgid "Total downloads"
 msgstr "下載總計"
 
-#: ../qml/AppDetailsPage.qml.in:616
+#: ../qml/AppDetailsPage.qml.in:633
 msgid "License"
 msgstr "許可証"
 
-#: ../qml/AppDetailsPage.qml.in:617
+#: ../qml/AppDetailsPage.qml.in:634
 msgid "N/A"
 msgstr "沒有"
 
-#: ../qml/AppDetailsPage.qml.in:629 ../qml/SettingsPage.qml.in:249
+#: ../qml/AppDetailsPage.qml.in:646 ../qml/SettingsPage.qml.in:187
 msgid "Source Code"
 msgstr "原始碼"
 
-#: ../qml/AppDetailsPage.qml.in:642
+#: ../qml/AppDetailsPage.qml.in:659
 msgid "Get support for this app"
 msgstr "獲得對這個應用程式的支援"
 
-#: ../qml/AppDetailsPage.qml.in:655
+#: ../qml/AppDetailsPage.qml.in:672
 msgid "Donate to support this app"
 msgstr "贊助來支援此應用程式"
 
-#: ../qml/AppDetailsPage.qml.in:668
+#: ../qml/AppDetailsPage.qml.in:685
 msgid "Help translate this app"
 msgstr "幫助翻譯此應用程式"
 
 #. TRANSLATORS: This is the button that shows a list of all the packages from the same publisher. %1 is the name of the publisher.
-#: ../qml/AppDetailsPage.qml.in:685
+#: ../qml/AppDetailsPage.qml.in:701
 msgid "More from %1"
 msgstr "更多來自 %1"
 
 #. TRANSLATORS: This is the button that shows a list of all the other packages in the same category. %1 is the name of the category.
-#: ../qml/AppDetailsPage.qml.in:700
+#: ../qml/AppDetailsPage.qml.in:715
 msgid "Other apps in %1"
 msgstr "%1 的其他應用程式"
 
-#: ../qml/AppDetailsPage.qml.in:711
+#: ../qml/AppDetailsPage.qml.in:726
 msgid "Package contents"
 msgstr "封裝內容"
 
-#: ../qml/AppDetailsPage.qml.in:798
+#: ../qml/AppDetailsPage.qml.in:814
 msgid "Permissions"
 msgstr "權限"
 
-#: ../qml/AppDetailsPage.qml.in:803
+#: ../qml/AppDetailsPage.qml.in:819
 msgid "Accounts"
 msgstr "帳戶"
 
-#: ../qml/AppDetailsPage.qml.in:804
+#: ../qml/AppDetailsPage.qml.in:820
 msgid "Audio"
 msgstr "音訊"
 
-#: ../qml/AppDetailsPage.qml.in:805
+#: ../qml/AppDetailsPage.qml.in:821
 msgid "Bluetooth"
 msgstr "藍牙"
 
-#: ../qml/AppDetailsPage.qml.in:806
+#: ../qml/AppDetailsPage.qml.in:822
 msgid "Calendar"
 msgstr "日曆"
 
-#: ../qml/AppDetailsPage.qml.in:807
+#: ../qml/AppDetailsPage.qml.in:823
 msgid "Camera"
 msgstr "相機"
 
-#: ../qml/AppDetailsPage.qml.in:808
+#: ../qml/AppDetailsPage.qml.in:824
 msgid "Connectivity"
 msgstr "連接"
 
-#: ../qml/AppDetailsPage.qml.in:809
+#: ../qml/AppDetailsPage.qml.in:825
 msgid "Contacts"
 msgstr "聯繫"
 
-#: ../qml/AppDetailsPage.qml.in:810
+#: ../qml/AppDetailsPage.qml.in:826
 msgid "Content Exchange Source"
 msgstr "內容替換源"
 
-#: ../qml/AppDetailsPage.qml.in:811
+#: ../qml/AppDetailsPage.qml.in:827
 msgid "Content Exchange"
 msgstr "內容替換"
 
-#: ../qml/AppDetailsPage.qml.in:812
+#: ../qml/AppDetailsPage.qml.in:828
 msgid "Debug"
 msgstr "除錯"
 
-#: ../qml/AppDetailsPage.qml.in:813
+#: ../qml/AppDetailsPage.qml.in:829
 msgid "History"
 msgstr "歷史"
 
-#: ../qml/AppDetailsPage.qml.in:814
+#: ../qml/AppDetailsPage.qml.in:830
 msgid "In App Purchases"
 msgstr "在應用程式內購買"
 
-#: ../qml/AppDetailsPage.qml.in:815
+#: ../qml/AppDetailsPage.qml.in:831
 msgid "Keep Display On"
 msgstr "繼續顯示"
 
-#: ../qml/AppDetailsPage.qml.in:816
+#: ../qml/AppDetailsPage.qml.in:832
 msgid "Location"
 msgstr "位置"
 
-#: ../qml/AppDetailsPage.qml.in:817
+#: ../qml/AppDetailsPage.qml.in:833
 msgid "Microphone"
 msgstr "麥克風"
 
-#: ../qml/AppDetailsPage.qml.in:818
+#: ../qml/AppDetailsPage.qml.in:834
 msgid "Read Music Files"
 msgstr "讀取音樂檔案"
 
-#: ../qml/AppDetailsPage.qml.in:819
+#: ../qml/AppDetailsPage.qml.in:835
 msgid "Music Files"
 msgstr "音樂檔案"
 
-#: ../qml/AppDetailsPage.qml.in:820
+#: ../qml/AppDetailsPage.qml.in:836
 msgid "Networking"
 msgstr "聯網"
 
-#: ../qml/AppDetailsPage.qml.in:821
+#: ../qml/AppDetailsPage.qml.in:837
 msgid "Read Picture Files"
 msgstr "讀取圖片檔案"
 
-#: ../qml/AppDetailsPage.qml.in:822
+#: ../qml/AppDetailsPage.qml.in:838
 msgid "Picture Files"
 msgstr "圖片檔案"
 
-#: ../qml/AppDetailsPage.qml.in:823
+#: ../qml/AppDetailsPage.qml.in:839
 msgid "Push Notifications"
 msgstr "推送通知"
 
-#: ../qml/AppDetailsPage.qml.in:824
+#: ../qml/AppDetailsPage.qml.in:840
 msgid "Sensors"
 msgstr "感測器"
 
-#: ../qml/AppDetailsPage.qml.in:825
+#: ../qml/AppDetailsPage.qml.in:841
 msgid "User Metrics"
 msgstr "使用者指標"
 
-#: ../qml/AppDetailsPage.qml.in:826
+#: ../qml/AppDetailsPage.qml.in:842
 msgid "Read Video Files"
 msgstr "讀取影片檔案"
 
-#: ../qml/AppDetailsPage.qml.in:827
+#: ../qml/AppDetailsPage.qml.in:843
 msgid "Video Files"
 msgstr "影片檔案"
 
-#: ../qml/AppDetailsPage.qml.in:828
+#: ../qml/AppDetailsPage.qml.in:844
 msgid "Video"
 msgstr "影片"
 
-#: ../qml/AppDetailsPage.qml.in:829
+#: ../qml/AppDetailsPage.qml.in:845
 msgid "Webview"
 msgstr "網路視圖"
 
-#: ../qml/AppDetailsPage.qml.in:830 ../qml/AppDetailsPage.qml.in:838
+#: ../qml/AppDetailsPage.qml.in:846 ../qml/AppDetailsPage.qml.in:854
 msgid "Unknown"
 msgstr ""
 
-#: ../qml/AppDetailsPage.qml.in:834
+#: ../qml/AppDetailsPage.qml.in:850
 msgid "Full System Access"
 msgstr "完整系統权限"
 
 #. TRANSLATORS: this will show when an app doesn't need any special permissions
-#: ../qml/AppDetailsPage.qml.in:843
+#: ../qml/AppDetailsPage.qml.in:859
 msgid "none required"
 msgstr "無權限要求"
 
-#: ../qml/AppDetailsPage.qml.in:879
+#: ../qml/AppDetailsPage.qml.in:895
 msgid "Read paths"
 msgstr "讀取路徑"
 
-#: ../qml/AppDetailsPage.qml.in:896
+#: ../qml/AppDetailsPage.qml.in:912
 msgid "Write paths"
 msgstr "寫入路徑"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in GB
-#: ../qml/AppDetailsPage.qml.in:971
+#: ../qml/AppDetailsPage.qml.in:998
 msgid "%1 GB"
 msgstr "%1 GB"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in MB
-#: ../qml/AppDetailsPage.qml.in:976
+#: ../qml/AppDetailsPage.qml.in:1003
 msgid "%1 MB"
 msgstr "%1 MB"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in kB
-#: ../qml/AppDetailsPage.qml.in:981
+#: ../qml/AppDetailsPage.qml.in:1008
 msgid "%1 kB"
 msgstr "%1 KB"
 
 #. TRANSLATORS: %1 is the size of a file, expressed in bytes
-#: ../qml/AppDetailsPage.qml.in:984
+#: ../qml/AppDetailsPage.qml.in:1011
 msgid "%1 bytes"
 msgstr "%1 位元組"
 
-#: ../qml/AppLocalDetailsPage.qml.in:130
+#: ../qml/AppLocalDetailsPage.qml.in:148
 msgid "This app could not be found in the OpenStore"
 msgstr "OpenStore 裡找不到此應用程式"
 
-#: ../qml/AppLocalDetailsPage.qml.in:133
+#: ../qml/AppLocalDetailsPage.qml.in:151
 msgid ""
 "You are currently offline and the app details could not be fetched from the "
 "OpenStore"
@@ -340,16 +349,6 @@ msgstr "分類"
 #: ../qml/CategoriesPage.qml.in:84
 msgid "Nothing to see here yet!"
 msgstr "這裏還沒有甚麼好看的！"
-
-#: ../qml/Components/BottomEdgePageStack.qml.in:102
-msgid "Back"
-msgstr "返回"
-
-#: ../qml/Components/BottomEdgePageStack.qml.in:102
-#: ../qml/Components/ReviewPreview.qml.in:103
-#: ../qml/Components/ReviewPreview.qml.in:117
-msgid "Close"
-msgstr "關閉"
 
 #: ../qml/Components/ContentRating.qml.in:27
 msgid "Cartoon Violence"
@@ -727,11 +726,16 @@ msgid ""
 "Age Rating Service</a>"
 msgstr ""
 
-#: ../qml/Components/HeaderMain.qml.in:27 ../qml/SettingsPage.qml.in:29
+#: ../qml/Components/DesktopSidebar.qml.in:95 ../qml/DiscoverPage.qml.in:197
+#: ../qml/DiscoverPage.qml.in:198 ../qml/InstalledAppsPage.qml.in:104
+msgid "Installed Apps"
+msgstr "已安裝應用程式"
+
+#: ../qml/Components/HeaderMain.qml.in:27 ../qml/SettingsPage.qml.in:31
 msgid "Settings"
 msgstr "設置"
 
-#: ../qml/Components/HeaderMain.qml.in:40 ../qml/SearchPage.qml.in:35
+#: ../qml/Components/HeaderMain.qml.in:37 ../qml/SearchPage.qml.in:35
 msgid "Search"
 msgstr "搜尋"
 
@@ -768,17 +772,17 @@ msgstr "推送助手"
 msgid "Accounts provider"
 msgstr "帳戶支援"
 
-#: ../qml/Components/PackageListItem.qml.in:48
-#: ../qml/Components/PackageTile.qml.in:93
-#: ../qml/Dialogs/FilterDialog.qml.in:155
+#: ../qml/Components/PackageListItem.qml.in:49
+#: ../qml/Components/PackageTile.qml.in:108
+#: ../qml/Dialogs/FilterDialog.qml.in:162
 msgid "Snap"
 msgstr ""
 
-#: ../qml/Components/PackageTile.qml.in:105
+#: ../qml/Components/PackageTile.qml.in:120
 msgid "Update available"
 msgstr "有可用的更新"
 
-#: ../qml/Components/PackageTile.qml.in:107
+#: ../qml/Components/PackageTile.qml.in:122
 msgid "✓ Installed"
 msgstr "✓已安裝"
 
@@ -789,6 +793,12 @@ msgstr "發生了問題..."
 #: ../qml/Components/ReviewPreview.qml.in:99
 msgid "Error Posting Review"
 msgstr "錯誤評論"
+
+#: ../qml/Components/ReviewPreview.qml.in:103
+#: ../qml/Components/ReviewPreview.qml.in:117
+#: ../qml/Dialogs/SystemUpdatesDialog.qml.in:50
+msgid "Close"
+msgstr "關閉"
 
 #: ../qml/Components/ReviewPreview.qml.in:113
 msgid "Review Posted Correctly"
@@ -819,212 +829,258 @@ msgid "Submit"
 msgstr "提交"
 
 #: ../qml/Components/ReviewPreview.qml.in:220
-#: ../qml/Dialogs/FilterDialog.qml.in:201
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:61
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:55
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:46
-#: ../qml/Dialogs/UninstallDialog.qml.in:42
+#: ../qml/Dialogs/FilterDialog.qml.in:208
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:58
+#: ../qml/Dialogs/SignOutDialog.qml.in:39
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:53
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:44
+#: ../qml/Dialogs/UninstallDialog.qml.in:40
 msgid "Cancel"
 msgstr "取消"
 
-#: ../qml/Components/ReviewPreview.qml.in:244
+#: ../qml/Components/ReviewPreview.qml.in:247
+#: ../qml/Components/ReviewPreview.qml.in:294
 msgid "%1 review. "
 msgid_plural "%1 reviews. "
 msgstr[0] "%1 評論 "
 
-#: ../qml/Components/ReviewPreview.qml.in:252
+#: ../qml/Components/ReviewPreview.qml.in:255
 msgid "Edit Review"
 msgstr "編輯評論"
 
-#: ../qml/Components/ReviewPreview.qml.in:255
+#: ../qml/Components/ReviewPreview.qml.in:258
 msgid "Review app"
 msgstr "評論應用程式"
 
-#: ../qml/Components/ReviewPreview.qml.in:258
+#: ../qml/Components/ReviewPreview.qml.in:261
 msgid "Sign in to review this app"
 msgstr "登入來評論此應用程式"
 
-#: ../qml/Components/ReviewPreview.qml.in:261
+#: ../qml/Components/ReviewPreview.qml.in:264
 msgid "Install this app to review it"
 msgstr "安裝此應用程式來進行評論"
 
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:26
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:26
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:25
-msgid "Warning"
-msgstr "注意"
+#: ../qml/Components/ReviewPreview.qml.in:298
+#, fuzzy
+#| msgid "%1 review. "
+#| msgid_plural "%1 reviews. "
+msgid "No reviews yet"
+msgstr "%1 評論 "
 
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:35
-msgid ""
-"You are currently using a non-standard domain for the OpenStore. This is a "
-"development feature. The domain you are using is:"
-msgstr ""
-"您目前正在為 OpenStore 使用非標準網域，這是一個開發特質。 您正在使用的網域"
-"是："
-
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:49
-msgid "Are you sure you want to continue?"
-msgstr "您確定要繼續嗎？"
-
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:53
-msgid "Yes, I know what I'm doing"
-msgstr "是的，我知道我在做什麼"
-
-#: ../qml/Dialogs/DomainWarningDialog.qml.in:61
-msgid "Get me out of here!"
-msgstr "不!帶我離開這裡！"
-
-#: ../qml/Dialogs/DonationDialog.qml.in:25
+#: ../qml/Dialogs/DonationDialog.qml.in:23
 msgid "Donating"
 msgstr "贊助"
 
-#: ../qml/Dialogs/DonationDialog.qml.in:26
+#: ../qml/Dialogs/DonationDialog.qml.in:24
 msgid "Would you like to support this app with a donation to the developer?"
 msgstr "您想透過向開發者贊助金錢來支持該應用程序式嗎？"
 
-#: ../qml/Dialogs/DonationDialog.qml.in:32
+#: ../qml/Dialogs/DonationDialog.qml.in:30
 msgid "Donate now"
 msgstr "現在贊助"
 
-#: ../qml/Dialogs/DonationDialog.qml.in:40
+#: ../qml/Dialogs/DonationDialog.qml.in:38
 msgid "Maybe later"
 msgstr "之後再說"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:27
+#: ../qml/Dialogs/FilterDialog.qml.in:24
 msgid "Filters and Sorting"
 msgstr "過濾器和排序"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:40
+#: ../qml/Dialogs/FilterDialog.qml.in:37
 msgid "Sort By"
 msgstr "排序方式"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:47 ../qml/Dialogs/FilterDialog.qml.in:67
+#: ../qml/Dialogs/FilterDialog.qml.in:44 ../qml/Dialogs/FilterDialog.qml.in:72
 msgid "Relevance"
 msgstr "關聯性"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:48
+#: ../qml/Dialogs/FilterDialog.qml.in:47
 msgid "Most Popular"
 msgstr "最受歡迎"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:49
+#: ../qml/Dialogs/FilterDialog.qml.in:48
 msgid "Least Popular"
 msgstr "最不受歡迎"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:50
+#: ../qml/Dialogs/FilterDialog.qml.in:51
 msgid "Title (A-Z)"
 msgstr "標題（A-Z）"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:51
+#: ../qml/Dialogs/FilterDialog.qml.in:52
 msgid "Title (Z-A)"
 msgstr "標題（Z-A）"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:52
+#: ../qml/Dialogs/FilterDialog.qml.in:55
 msgid "Newest"
 msgstr "最新"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:53
+#: ../qml/Dialogs/FilterDialog.qml.in:56
 msgid "Oldest"
 msgstr "最舊"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:54
+#: ../qml/Dialogs/FilterDialog.qml.in:59
 msgid "Latest Update"
 msgstr "最新更新"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:55
+#: ../qml/Dialogs/FilterDialog.qml.in:60
 msgid "Oldest Update"
 msgstr "最舊更新"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:95
+#: ../qml/Dialogs/FilterDialog.qml.in:100
 msgid "Type"
 msgstr "類型"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:102
-#: ../qml/Dialogs/FilterDialog.qml.in:117
+#: ../qml/Dialogs/FilterDialog.qml.in:108
+#: ../qml/Dialogs/FilterDialog.qml.in:123
 msgid "All Types"
 msgstr "所有類型"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:103
+#: ../qml/Dialogs/FilterDialog.qml.in:109
 msgid "Apps"
 msgstr "應用程式"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:104
+#: ../qml/Dialogs/FilterDialog.qml.in:110
 msgid "Bookmarks"
 msgstr "書籤"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:105
+#: ../qml/Dialogs/FilterDialog.qml.in:111
 msgid "Web Apps"
 msgstr "網路應用程式"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:145
+#: ../qml/Dialogs/FilterDialog.qml.in:152
 #, fuzzy
 #| msgid "Package contents"
 msgid "Package Type"
 msgstr "封裝內容"
 
-#: ../qml/Dialogs/FilterDialog.qml.in:153
-#: ../qml/Dialogs/FilterDialog.qml.in:167
+#: ../qml/Dialogs/FilterDialog.qml.in:160
+#: ../qml/Dialogs/FilterDialog.qml.in:174
 msgid "All"
 msgstr ""
 
-#: ../qml/Dialogs/FilterDialog.qml.in:154
+#: ../qml/Dialogs/FilterDialog.qml.in:161
 msgid "Click"
 msgstr ""
 
-#: ../qml/Dialogs/FilterDialog.qml.in:193
+#: ../qml/Dialogs/FilterDialog.qml.in:200
 msgid "Apply"
 msgstr "套用"
 
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:27
+#: ../qml/Dialogs/IndexSetupDialog.qml.in:24
+msgid "Setting up the app catalog"
+msgstr ""
+
+#: ../qml/Dialogs/IndexSetupDialog.qml.in:76
+msgid "Retry"
+msgstr ""
+
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:24
 msgid "Install unknown app?"
 msgstr "要安裝未知的應用程式嗎?"
 
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:28
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:25
 msgid ""
 "Do you want to install the unknown app %1? Installing apps from outside the "
 "OpenStore is not recommended and can potentially harm your system. Only "
 "install this app if you got it from a trusted source."
 msgstr ""
 
-#: ../qml/Dialogs/InstallWarningDialog.qml.in:51
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:37
+#: ../qml/Dialogs/InstallWarningDialog.qml.in:48
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:35
 msgid "I understand the risks"
 msgstr "我了解風險"
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:26
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:29
+msgid "Installation failed"
+msgstr "安裝失敗"
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:29
+#, fuzzy
+#| msgid "Remove"
+msgid "Removal failed"
+msgstr "移除"
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:33
+msgid "The package could not be removed."
+msgstr ""
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:35
+msgid "The package could not be downloaded."
+msgstr ""
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:37
+#, fuzzy
+#| msgid ""
+#| "The package could not be installed. Make sure it is a valid click package."
+msgid "The package could not be installed."
+msgstr "無法安裝該軟體。確保它是有效的軟體封包。"
+
+#: ../qml/Dialogs/InstallationErrorDialog.qml.in:44 ../qml/Main.qml.in:432
+#: ../qml/Main.qml.in:447
+msgid "OK"
+msgstr "好的"
+
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:23
 msgid "Review confirmation"
 msgstr ""
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:27
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:24
 msgid ""
 "Would you like to contact the publisher or file a bug instead? By opening a "
 "discussion with the developer(s) you could be helping to improve this app."
 msgstr ""
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:37
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:34
 msgid "Get support"
 msgstr "獲得支援"
 
-#: ../qml/Dialogs/NegativeReviewDialog.qml.in:47
+#: ../qml/Dialogs/NegativeReviewDialog.qml.in:44
 msgid "Post my review"
 msgstr "發佈我的評論"
 
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:27
+#: ../qml/Dialogs/SignOutDialog.qml.in:23
+#: ../qml/Dialogs/SignOutDialog.qml.in:30 ../qml/SettingsPage.qml.in:103
+msgid "Sign Out"
+msgstr "登出"
+
+#: ../qml/Dialogs/SignOutDialog.qml.in:24
+msgid "Do you want to Sign Out of your OpenStore account?"
+msgstr ""
+
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:24
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:23
+msgid "Warning"
+msgstr "注意"
+
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:25
 msgid ""
 "Not all snaps were designed with Ubuntu Touch in mind and might not work "
 "well."
 msgstr ""
 
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:39
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:37
 msgid "Don't show this warning again"
 msgstr ""
 
-#: ../qml/Dialogs/SnapWarningDialog.qml.in:43
+#: ../qml/Dialogs/SnapWarningDialog.qml.in:41
 #, fuzzy
 #| msgid "I understand the risks"
 msgid "I understand"
 msgstr "我了解風險"
 
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:30
+#. TRANSLATORS: %1 is the number of library and tool updates
+#: ../qml/Dialogs/SystemUpdatesDialog.qml.in:24
+#, fuzzy
+#| msgid "Available updates (%1)"
+msgid "Library and tool updates (%1)"
+msgstr "可用的更新 (%1)"
+
+#: ../qml/Dialogs/SystemUpdatesDialog.qml.in:25
+msgid "These will be updated along with your apps when you choose Update all."
+msgstr ""
+
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:28
 #, fuzzy
 #| msgid ""
 #| "This app has access to restricted parts of the system and all of your "
@@ -1042,7 +1098,7 @@ msgstr ""
 "OpenStore維護人員已審核了該應用程序的代碼以確保安全，但對於您的裝置或安裝此應"
 "用程式而導致的數據損壞，他們概不負責。"
 
-#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:31
+#: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:29
 #, fuzzy
 #| msgid ""
 #| "This app has access to restricted parts of the system and all of your "
@@ -1061,41 +1117,40 @@ msgstr ""
 "OpenStore維護人員已審核了該應用程序的代碼以確保安全，但對於您的裝置或安裝此應"
 "用程式而導致的數據損壞，他們概不負責。"
 
-#: ../qml/Dialogs/UninstallDialog.qml.in:25
+#: ../qml/Dialogs/UninstallDialog.qml.in:23
 msgid "Remove package"
 msgstr "刪除封包"
 
-#: ../qml/Dialogs/UninstallDialog.qml.in:26
+#: ../qml/Dialogs/UninstallDialog.qml.in:24
 msgid "Do you want to remove %1?"
 msgstr "您想要刪除 %1 嗎？"
 
-#: ../qml/DiscoverPage.qml.in:40
+#: ../qml/DiscoverPage.qml.in:52
+msgid "Discover"
+msgstr "發現"
+
+#: ../qml/DiscoverPage.qml.in:52
 msgid "OpenStore"
 msgstr "OpenStore"
 
-#: ../qml/DiscoverPage.qml.in:76
+#: ../qml/DiscoverPage.qml.in:88
 msgid "by %1"
 msgstr "來自 %1"
 
-#: ../qml/DiscoverPage.qml.in:130
+#: ../qml/DiscoverPage.qml.in:148
 msgid "You are currently offline"
 msgstr "你目前離線"
 
-#: ../qml/DiscoverPage.qml.in:146
+#: ../qml/DiscoverPage.qml.in:164
 msgid "OpenStore update available"
 msgstr "OpenStore 有可用的更新"
 
-#: ../qml/DiscoverPage.qml.in:176
+#: ../qml/DiscoverPage.qml.in:197
 msgid " (%1 update available)"
 msgid_plural " (%1 updates available)"
 msgstr[0] " （%1 有可用的更新）"
 
-#: ../qml/DiscoverPage.qml.in:176 ../qml/DiscoverPage.qml.in:177
-#: ../qml/InstalledAppsPage.qml.in:52
-msgid "Installed Apps"
-msgstr "已安裝應用程式"
-
-#: ../qml/DiscoverPage.qml.in:201
+#: ../qml/DiscoverPage.qml.in:224
 msgid "Browse Apps by Category"
 msgstr "依照類別瀏覽應用程式"
 
@@ -1115,126 +1170,129 @@ msgstr "此類別尚未發布任何應用程式。"
 msgid "Try with a different search."
 msgstr "嘗試使用不同的搜尋。"
 
-#. TRANSLATORS: %1 is the number of installed click apps
-#: ../qml/InstalledAppsPage.qml.in:80
-msgid "Installed apps (%1)"
-msgstr "已安裝應用程式 (%1)"
-
-#. TRANSLATORS: %1 is the number of available app updates
-#: ../qml/InstalledAppsPage.qml.in:84
+#. TRANSLATORS: %1 is the number of available updates
+#: ../qml/InstalledAppsPage.qml.in:125
 msgid "Available updates (%1)"
 msgstr "可用的更新 (%1)"
 
-#. TRANSLATORS: %1 is the number of installed snap apps
-#: ../qml/InstalledAppsPage.qml.in:88
-#, fuzzy
-#| msgid "Installed apps (%1)"
-msgid "Installed Snap apps (%1)"
-msgstr "已安裝應用程式 (%1)"
+#: ../qml/InstalledAppsPage.qml.in:126
+msgid "Update all"
+msgstr "全部更新"
+
+#. TRANSLATORS: %1 is the number of library and tool updates
+#: ../qml/InstalledAppsPage.qml.in:157
+msgid "%1 library and tool update"
+msgid_plural "%1 library and tool updates"
+msgstr[0] ""
 
 #. TRANSLATORS: %1 is the number of apps that can be downgraded
-#: ../qml/InstalledAppsPage.qml.in:92
+#: ../qml/InstalledAppsPage.qml.in:194
 msgid "Stable version available (%1)"
 msgstr "有可用的穩定版本 (%1)"
 
-#: ../qml/InstalledAppsPage.qml.in:95
+#: ../qml/InstalledAppsPage.qml.in:195
 msgid ""
 "The installed versions of these apps did not come from the OpenStore but a "
 "stable version is available."
 msgstr ""
 "此應用程式的已安裝版本不是來自 OpenStore 的伺服器，但有提供了穩定版本。"
 
-#: ../qml/InstalledAppsPage.qml.in:96
-msgid "Update all"
-msgstr "全部更新"
+#. TRANSLATORS: %1 is the number of installed click apps
+#: ../qml/InstalledAppsPage.qml.in:210
+msgid "Installed apps (%1)"
+msgstr "已安裝應用程式 (%1)"
 
-#: ../qml/InstalledAppsPage.qml.in:207
+#. TRANSLATORS: %1 is the number of installed snap apps
+#: ../qml/InstalledAppsPage.qml.in:225
+#, fuzzy
+#| msgid "Installed apps (%1)"
+msgid "Installed Snap apps (%1)"
+msgstr "已安裝應用程式 (%1)"
+
+#: ../qml/InstalledAppsPage.qml.in:330
 msgid "No apps found"
 msgstr "未找到應用程式"
 
-#: ../qml/InstalledAppsPage.qml.in:208
+#: ../qml/InstalledAppsPage.qml.in:331
 msgid "No app has been installed from OpenStore yet."
 msgstr "尚未從 OpenStore 安裝任何應用程式。"
 
-#: ../qml/Main.qml.in:338 ../qml/SearchPage.qml.in:55
+#: ../qml/Main.qml.in:371 ../qml/SearchPage.qml.in:59
 msgid "Filters"
 msgstr "過濾器"
 
-#: ../qml/Main.qml.in:387
+#: ../qml/Main.qml.in:428
 msgid "App installed"
 msgstr "應用程式已安裝"
 
-#: ../qml/Main.qml.in:388
+#: ../qml/Main.qml.in:429
 msgid "The app has been installed successfully."
 msgstr "該應用程式已成功安裝。"
 
-#: ../qml/Main.qml.in:391 ../qml/Main.qml.in:404 ../qml/Main.qml.in:419
-msgid "OK"
-msgstr "好的"
-
-#: ../qml/Main.qml.in:400
-msgid "Installation failed"
-msgstr "安裝失敗"
-
-#: ../qml/Main.qml.in:401
-msgid ""
-"The package could not be installed. Make sure it is a valid click package."
-msgstr "無法安裝該軟體。確保它是有效的軟體封包。"
-
-#: ../qml/Main.qml.in:415
+#: ../qml/Main.qml.in:443
 msgid "Installation failed (Error %1)"
 msgstr "安裝失敗 (錯誤 %1)"
 
-#: ../qml/SearchPage.qml.in:48
-msgid "Search in OpenStore..."
-msgstr "在 Open Store 中搜尋..."
-
-#: ../qml/SettingsPage.qml.in:113
-msgid "OpenStore Account"
-msgstr "OpenStore 帳戶"
-
-#: ../qml/SettingsPage.qml.in:121 ../qml/SignInPage.qt5.qml.in:31
-#: ../qml/SignInPage.qt6.qml.in:31
-msgid "Sign In"
-msgstr "登入"
-
-#: ../qml/SettingsPage.qml.in:138
-msgid "Sign Out"
-msgstr "登出"
-
-#: ../qml/SettingsPage.qml.in:166
-msgid "General"
-msgstr ""
-
-#: ../qml/SettingsPage.qml.in:172
-#, fuzzy
-#| msgid "Get support"
-msgid "Enable snap support"
-msgstr "獲得支援"
-
-#: ../qml/SettingsPage.qml.in:190
-msgid "Only show Lomiri-compatible snaps"
-msgstr ""
-
-#: ../qml/SettingsPage.qml.in:207
+#: ../qml/NsfwSetting.qml.in:28
 msgid "Hide adult-oriented content"
 msgstr "隱藏成人內容"
 
-#: ../qml/SettingsPage.qml.in:217
+#: ../qml/NsfwSetting.qml.in:38
 msgid ""
 "By typing your password you take full responsibility for showing NSFW "
 "content."
 msgstr "透過輸入密碼時，您將對於顯示敏感內容得承擔全部的責任。"
 
-#: ../qml/SettingsPage.qml.in:242
+#: ../qml/SearchPage.qml.in:51
+msgid "Search in OpenStore..."
+msgstr "在 Open Store 中搜尋..."
+
+#: ../qml/SettingsPage.qml.in:78
+msgid "OpenStore Account (optional, for leaving reviews)"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:86 ../qml/SignInPage.qt5.qml.in:31
+#: ../qml/SignInPage.qt6.qml.in:31
+msgid "Sign In"
+msgstr "登入"
+
+#: ../qml/SettingsPage.qml.in:116
+msgid "General"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:123
+#, fuzzy
+#| msgid "Get support"
+msgid "Enable snap support"
+msgstr "獲得支援"
+
+#: ../qml/SettingsPage.qml.in:141
+msgid "Only show Lomiri-compatible snaps"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:159
+#, fuzzy
+#| msgid "Source Code"
+msgid "Sources"
+msgstr "原始碼"
+
+#: ../qml/SettingsPage.qml.in:167
+msgid "Refresh catalog"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:172
 msgid "About OpenStore"
 msgstr "關於 OpenStore"
 
-#: ../qml/SettingsPage.qml.in:258
+#: ../qml/SettingsPage.qml.in:178
+msgid "API server"
+msgstr ""
+
+#: ../qml/SettingsPage.qml.in:196
 msgid "Report an issue"
 msgstr "報告問題"
 
-#: ../qml/SettingsPage.qml.in:267
+#: ../qml/SettingsPage.qml.in:205
 msgid "Additional Icons by"
 msgstr "附加圖示來自"
 
@@ -1243,6 +1301,28 @@ msgid "software;apps;applications;programs;store;market;play;click;discover;inst
 msgstr ""
 "software;apps;applications;programs;store;market;play;click;discover;install;"
 "軟體;應用程式;程式;商店;市場;播放;點擊;發現;安裝;"
+
+#~ msgid "Back"
+#~ msgstr "返回"
+
+#~ msgid ""
+#~ "You are currently using a non-standard domain for the OpenStore. This is "
+#~ "a development feature. The domain you are using is:"
+#~ msgstr ""
+#~ "您目前正在為 OpenStore 使用非標準網域，這是一個開發特質。 您正在使用的網域"
+#~ "是："
+
+#~ msgid "Are you sure you want to continue?"
+#~ msgstr "您確定要繼續嗎？"
+
+#~ msgid "Yes, I know what I'm doing"
+#~ msgstr "是的，我知道我在做什麼"
+
+#~ msgid "Get me out of here!"
+#~ msgstr "不!帶我離開這裡！"
+
+#~ msgid "OpenStore Account"
+#~ msgstr "OpenStore 帳戶"
 
 #~ msgid "Parental control"
 #~ msgstr "家長控制"
@@ -1286,9 +1366,6 @@ msgstr ""
 
 #~ msgid "Pick"
 #~ msgstr "選擇"
-
-#~ msgid "Discover"
-#~ msgstr "發現"
 
 #~ msgid "Update OpenStore now!"
 #~ msgstr "立即更新 OpenStore！"

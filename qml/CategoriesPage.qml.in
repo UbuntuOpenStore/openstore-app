@@ -71,7 +71,7 @@ Page {
                         sourceSize: Qt.size(width, height)
                     }
 
-                    title.text: "%1 (%2)".arg(model.name).arg(model.count)
+                    title.text: "%1 (%2)".arg(model.name).arg(Number(model.count).toLocaleString(Qt.locale(), 'f', 0))
                     ProgressionSlot {}
                 }
             }

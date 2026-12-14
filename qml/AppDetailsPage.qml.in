@@ -612,7 +612,7 @@ Page {
                 ListItemLayout {
                     anchors.centerIn: parent
                     title.text: i18n.tr("Downloads of the latest version")
-                    subtitle.text: app.latestDownloads
+                    subtitle.text: Number(app.latestDownloads).toLocaleString(Qt.locale(), 'f', 0)
                 }
             }
 
@@ -622,7 +622,7 @@ Page {
                 ListItemLayout {
                     anchors.centerIn: parent
                     title.text: i18n.tr("Total downloads")
-                    subtitle.text: app.totalDownloads
+                    subtitle.text: Number(app.totalDownloads).toLocaleString(Qt.locale(), 'f', 0)
                 }
             }
 

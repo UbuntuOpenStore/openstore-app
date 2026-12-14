@@ -1175,11 +1175,11 @@ msgstr "OpenStore 账号"
 
 #: ../qml/SettingsPage.qml.in:121 ../qml/SignInPage.qt5.qml.in:31
 #: ../qml/SignInPage.qt6.qml.in:31
-msgid "Sign in"
+msgid "Sign In"
 msgstr "登陆"
 
 #: ../qml/SettingsPage.qml.in:138
-msgid "Sign out"
+msgid "Sign Out"
 msgstr "注销"
 
 #: ../qml/SettingsPage.qml.in:166

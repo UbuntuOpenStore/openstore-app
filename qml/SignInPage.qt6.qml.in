@@ -28,7 +28,7 @@ Page {
 
     header: Components.HeaderBase {
         id: header
-        title: i18n.tr("Sign in")
+        title: i18n.tr("Sign In")
     }
 
     WebEngineView {

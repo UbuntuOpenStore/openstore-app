@@ -33,6 +33,7 @@
         <file>Dialogs/UnconfinedWarningDialog.qml</file>
         <file>Dialogs/SnapWarningDialog.qml</file>
         <file>Dialogs/NegativeReviewDialog.qml</file>
+        <file>Dialogs/SignOutDialog.qml</file>
         <file>Dialogs/IndexSetupDialog.qml</file>
         <file>Dialogs/FilterDialog.qml</file>
         <file>DiscoverPage.qml</file>

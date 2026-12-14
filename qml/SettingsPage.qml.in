@@ -17,10 +17,12 @@
 
 import QtQuick 2.4
 import Lomiri.Components @LOMIRI_COMPONENTS_VERSION@
+import Lomiri.Components.Popups @LOMIRI_COMPONENTS_VERSION@
 import Morph.Web 0.1
 import OpenStore 1.0
 
 import "Components" as Components
+import "Dialogs" as Dialogs
 
 Page {
     id: rootItem
@@ -81,7 +83,7 @@ Page {
                 onClicked: pageStack.push(Qt.resolvedUrl("./SignInPage.qml"))
                 ListItemLayout {
                     anchors.centerIn: parent
-                    title.text: i18n.tr("Sign in")
+                    title.text: i18n.tr("Sign In")
 
                     Icon {
                         name: "account"
@@ -95,10 +97,10 @@ Page {
 
             ListItem {
                 visible: root.apiKey !== ""
-                onClicked: root.apiKey = ""
+                onClicked: PopupUtils.open(signOutQuestion, rootItem)
                 ListItemLayout {
                     anchors.centerIn: parent
-                    title.text: i18n.tr("Sign out")
+                    title.text: i18n.tr("Sign Out")
 
                     Icon {
                         name: "edit-clear"
@@ -171,12 +173,10 @@ Page {
             }
 
             ListItem {
-                onClicked: Qt.openUrlExternally(OpenStoreNetworkManager.baseUrl)
                 ListItemLayout {
                     anchors.centerIn: parent
                     title.text: i18n.tr("API server")
                     subtitle.text: OpenStoreNetworkManager.baseUrl
-                    ProgressionSlot {}
                 }
             }
 
@@ -207,6 +207,13 @@ Page {
                     ProgressionSlot {}
                 }
             }
+        }
+    }
+
+    Component {
+        id: signOutQuestion
+        Dialogs.SignOutDialog {
+            onAccepted: root.apiKey = ""
         }
     }
 }

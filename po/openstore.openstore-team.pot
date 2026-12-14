@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openstore.openstore-team\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 04:55+0000\n"
+"POT-Creation-Date: 2026-12-14 04:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -715,7 +715,7 @@ msgstr ""
 msgid "Installed Apps"
 msgstr ""
 
-#: ../qml/Components/HeaderMain.qml.in:27 ../qml/SettingsPage.qml.in:29
+#: ../qml/Components/HeaderMain.qml.in:27 ../qml/SettingsPage.qml.in:31
 msgid "Settings"
 msgstr ""
 
@@ -815,6 +815,7 @@ msgstr ""
 #: ../qml/Components/ReviewPreview.qml.in:220
 #: ../qml/Dialogs/FilterDialog.qml.in:208
 #: ../qml/Dialogs/InstallWarningDialog.qml.in:58
+#: ../qml/Dialogs/SignOutDialog.qml.in:39
 #: ../qml/Dialogs/SnapWarningDialog.qml.in:53
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:44
 #: ../qml/Dialogs/UninstallDialog.qml.in:40
@@ -1013,6 +1014,15 @@ msgstr ""
 msgid "Post my review"
 msgstr ""
 
+#: ../qml/Dialogs/SignOutDialog.qml.in:23
+#: ../qml/Dialogs/SignOutDialog.qml.in:30 ../qml/SettingsPage.qml.in:103
+msgid "Sign Out"
+msgstr ""
+
+#: ../qml/Dialogs/SignOutDialog.qml.in:24
+msgid "Do you want to Sign Out of your OpenStore account?"
+msgstr ""
+
 #: ../qml/Dialogs/SnapWarningDialog.qml.in:24
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:23
 msgid "Warning"
@@ -1187,44 +1197,40 @@ msgstr ""
 msgid "Search in OpenStore..."
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:76
+#: ../qml/SettingsPage.qml.in:78
 msgid "OpenStore Account (optional, for leaving reviews)"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:84 ../qml/SignInPage.qt5.qml.in:31
+#: ../qml/SettingsPage.qml.in:86 ../qml/SignInPage.qt5.qml.in:31
 #: ../qml/SignInPage.qt6.qml.in:31
-msgid "Sign in"
+msgid "Sign In"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:101
-msgid "Sign out"
-msgstr ""
-
-#: ../qml/SettingsPage.qml.in:114
+#: ../qml/SettingsPage.qml.in:116
 msgid "General"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:121
+#: ../qml/SettingsPage.qml.in:123
 msgid "Enable snap support"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:139
+#: ../qml/SettingsPage.qml.in:141
 msgid "Only show Lomiri-compatible snaps"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:157
+#: ../qml/SettingsPage.qml.in:159
 msgid "Sources"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:165
+#: ../qml/SettingsPage.qml.in:167
 msgid "Refresh catalog"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:170
+#: ../qml/SettingsPage.qml.in:172
 msgid "About OpenStore"
 msgstr ""
 
-#: ../qml/SettingsPage.qml.in:177
+#: ../qml/SettingsPage.qml.in:178
 msgid "API server"
 msgstr ""
 
@@ -1237,6 +1243,5 @@ msgid "Additional Icons by"
 msgstr ""
 
 #: openstore.desktop.in.h:1
-msgid ""
-"software;apps;applications;programs;store;market;play;click;discover;install;"
+msgid "software;apps;applications;programs;store;market;play;click;discover;install;"
 msgstr ""

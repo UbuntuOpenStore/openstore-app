@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: openstore.openstore-team\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 04:08+0000\n"
-"PO-Revision-Date: 2026-08-09 21:51+0000\n"
+"PO-Revision-Date: 2026-12-15 18:14+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-app/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../qml/AppDetailsPage.qml.in:128 ../qml/AppLocalDetailsPage.qml.in:35
 msgid "App details"
@@ -50,13 +50,13 @@ msgstr "Paigalduse suurus: "
 
 #: ../qml/AppDetailsPage.qml.in:191
 msgid "plus dependencies"
-msgstr ""
+msgstr "lisaks sõltuvused"
 
 #: ../qml/AppDetailsPage.qml.in:193
 msgid "plus %1 dependency"
 msgid_plural "plus %1 dependencies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "lisaks %1 sõltuvus"
+msgstr[1] "lisaks %1 sõltuvust"
 
 #: ../qml/AppDetailsPage.qml.in:197
 msgid "Download Size: "
@@ -873,11 +873,8 @@ msgid "Install this app to review it"
 msgstr "Arvustamiseks palun paigalda rakendus"
 
 #: ../qml/Components/ReviewPreview.qml.in:298
-#, fuzzy
-#| msgid "%1 review. "
-#| msgid_plural "%1 reviews. "
 msgid "No reviews yet"
-msgstr "%1 arvustus. "
+msgstr "Ühtegi arvustust veel pole"
 
 #: ../qml/Dialogs/DonationDialog.qml.in:23
 msgid "Donating"
@@ -979,11 +976,11 @@ msgstr "Rakenda"
 
 #: ../qml/Dialogs/IndexSetupDialog.qml.in:24
 msgid "Setting up the app catalog"
-msgstr ""
+msgstr "Seadistan rakenduste kataloogi"
 
 #: ../qml/Dialogs/IndexSetupDialog.qml.in:76
 msgid "Retry"
-msgstr ""
+msgstr "Proovi uuesti"
 
 #: ../qml/Dialogs/InstallWarningDialog.qml.in:24
 msgid "Install unknown app?"
@@ -1010,27 +1007,20 @@ msgid "Installation failed"
 msgstr "Paigaldamine ei õnnestunud"
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:29
-#, fuzzy
-#| msgid "Remove"
 msgid "Removal failed"
-msgstr "Eemalda"
+msgstr "Eemaldamine ei õnnestunud"
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:33
 msgid "The package could not be removed."
-msgstr ""
+msgstr "Selle paketi eemaldamine ei õnnestunud."
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:35
 msgid "The package could not be downloaded."
-msgstr ""
+msgstr "Selle paketi allalaadimine ei õnnestunud."
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:37
-#, fuzzy
-#| msgid ""
-#| "The package could not be installed. Make sure it is a valid click package."
 msgid "The package could not be installed."
-msgstr ""
-"Paketi paigaldamine ei õnnestunud. Palun kontrolli, et see on korrektne "
-"click-pakett."
+msgstr "Paketi paigaldamine ei õnnestunud."
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:44 ../qml/Main.qml.in:432
 #: ../qml/Main.qml.in:447
@@ -1065,7 +1055,7 @@ msgstr "Logi välja"
 
 #: ../qml/Dialogs/SignOutDialog.qml.in:24
 msgid "Do you want to Sign Out of your OpenStore account?"
-msgstr ""
+msgstr "Kas soovid OpenStore'i kasutajakontolt välja logida?"
 
 #: ../qml/Dialogs/SnapWarningDialog.qml.in:24
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:23
@@ -1090,14 +1080,12 @@ msgstr "Ma saan sellest aru"
 
 #. TRANSLATORS: %1 is the number of library and tool updates
 #: ../qml/Dialogs/SystemUpdatesDialog.qml.in:24
-#, fuzzy
-#| msgid "Available updates (%1)"
 msgid "Library and tool updates (%1)"
-msgstr "Saadaval uuendused (%1)"
+msgstr "Teekide ja tarvikute uuendused (%1)"
 
 #: ../qml/Dialogs/SystemUpdatesDialog.qml.in:25
 msgid "These will be updated along with your apps when you choose Update all."
-msgstr ""
+msgstr "Need uuendatakse koos sinu rakendustega, kui valid „Uuenda kõik“."
 
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:28
 msgid ""
@@ -1138,7 +1126,7 @@ msgstr "Kas sa kindlasti soovid selle paketi eemaldada: %1?"
 
 #: ../qml/DiscoverPage.qml.in:52
 msgid "Discover"
-msgstr ""
+msgstr "Otsi ja avasta"
 
 #: ../qml/DiscoverPage.qml.in:52
 msgid "OpenStore"
@@ -1195,8 +1183,8 @@ msgstr "Uuenda kõik"
 #: ../qml/InstalledAppsPage.qml.in:157
 msgid "%1 library and tool update"
 msgid_plural "%1 library and tool updates"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 teekide ja tarvikute uuendus"
+msgstr[1] "%1 teekide ja tarvikute uuendust"
 
 #. TRANSLATORS: %1 is the number of apps that can be downgraded
 #: ../qml/InstalledAppsPage.qml.in:194
@@ -1264,6 +1252,7 @@ msgstr "Otsi OpenStore'ist..."
 #: ../qml/SettingsPage.qml.in:78
 msgid "OpenStore Account (optional, for leaving reviews)"
 msgstr ""
+"OpenStore'i kasutajakonto (kui tahad lisada, vajalik arvustuste koostamiseks)"
 
 #: ../qml/SettingsPage.qml.in:86 ../qml/SignInPage.qt5.qml.in:31
 #: ../qml/SignInPage.qt6.qml.in:31
@@ -1283,14 +1272,12 @@ msgid "Only show Lomiri-compatible snaps"
 msgstr "Näita vaid Lomiriga ühilduvaid snap-pakette"
 
 #: ../qml/SettingsPage.qml.in:159
-#, fuzzy
-#| msgid "Source Code"
 msgid "Sources"
-msgstr "Lähtekood"
+msgstr "Allikad"
 
 #: ../qml/SettingsPage.qml.in:167
 msgid "Refresh catalog"
-msgstr ""
+msgstr "Laadi kataloogi andmed uuesti"
 
 #: ../qml/SettingsPage.qml.in:172
 msgid "About OpenStore"
@@ -1298,7 +1285,7 @@ msgstr "Rakenduse teave: OpenStore"
 
 #: ../qml/SettingsPage.qml.in:178
 msgid "API server"
-msgstr ""
+msgstr "API-server"
 
 #: ../qml/SettingsPage.qml.in:196
 msgid "Report an issue"

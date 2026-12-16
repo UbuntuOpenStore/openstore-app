@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: openstore\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 04:08+0000\n"
-"PO-Revision-Date: 2026-08-11 14:52+0000\n"
-"Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
+"PO-Revision-Date: 2026-12-17 10:00+0000\n"
+"Last-Translator: Heimen Stoffels <vistaus@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-app/nl/>\n"
 "Language: nl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Launchpad-Export-Date: 2017-05-26 05:59+0000\n"
 
 #: ../qml/AppDetailsPage.qml.in:128 ../qml/AppLocalDetailsPage.qml.in:35
@@ -51,13 +51,13 @@ msgstr "Installatiegrootte: "
 
 #: ../qml/AppDetailsPage.qml.in:191
 msgid "plus dependencies"
-msgstr ""
+msgstr "en afhankelijkheden"
 
 #: ../qml/AppDetailsPage.qml.in:193
 msgid "plus %1 dependency"
 msgid_plural "plus %1 dependencies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "en %1 afhankelijkheid"
+msgstr[1] "en %1 afhankelijkheden"
 
 #: ../qml/AppDetailsPage.qml.in:197
 msgid "Download Size: "
@@ -867,11 +867,8 @@ msgid "Install this app to review it"
 msgstr "Installeer om een recensie te kunnen plaatsen."
 
 #: ../qml/Components/ReviewPreview.qml.in:298
-#, fuzzy
-#| msgid "%1 review. "
-#| msgid_plural "%1 reviews. "
 msgid "No reviews yet"
-msgstr "%1 recensie. "
+msgstr "Er zijn nog geen recensies."
 
 #: ../qml/Dialogs/DonationDialog.qml.in:23
 msgid "Donating"
@@ -975,11 +972,11 @@ msgstr "Toepassen"
 
 #: ../qml/Dialogs/IndexSetupDialog.qml.in:24
 msgid "Setting up the app catalog"
-msgstr ""
+msgstr "Bezig met samenstellen van catalogus…"
 
 #: ../qml/Dialogs/IndexSetupDialog.qml.in:76
 msgid "Retry"
-msgstr ""
+msgstr "Opnieuw proberen"
 
 #: ../qml/Dialogs/InstallWarningDialog.qml.in:24
 msgid "Install unknown app?"
@@ -1005,26 +1002,20 @@ msgid "Installation failed"
 msgstr "Installatie mislukt"
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:29
-#, fuzzy
-#| msgid "Remove"
 msgid "Removal failed"
-msgstr "Verwijderen"
+msgstr "Mislukte verwijderen"
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:33
 msgid "The package could not be removed."
-msgstr ""
+msgstr "Dit pakket kan niet worden verwijderd."
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:35
 msgid "The package could not be downloaded."
-msgstr ""
+msgstr "Dit pakket kan niet worden gedownload."
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:37
-#, fuzzy
-#| msgid ""
-#| "The package could not be installed. Make sure it is a valid click package."
 msgid "The package could not be installed."
-msgstr ""
-"Dit pakket kan niet worden geïnstalleerd. Zorg voor een geldig click-pakket."
+msgstr "Dit pakket kan niet worden geïnstalleerd."
 
 #: ../qml/Dialogs/InstallationErrorDialog.qml.in:44 ../qml/Main.qml.in:432
 #: ../qml/Main.qml.in:447
@@ -1058,7 +1049,7 @@ msgstr "Uitloggen"
 
 #: ../qml/Dialogs/SignOutDialog.qml.in:24
 msgid "Do you want to Sign Out of your OpenStore account?"
-msgstr ""
+msgstr "Weet je zeker dat je wilt uitloggen van je OpenStore-account?"
 
 #: ../qml/Dialogs/SnapWarningDialog.qml.in:24
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:23
@@ -1083,14 +1074,13 @@ msgstr "Ik begrijp het"
 
 #. TRANSLATORS: %1 is the number of library and tool updates
 #: ../qml/Dialogs/SystemUpdatesDialog.qml.in:24
-#, fuzzy
-#| msgid "Available updates (%1)"
 msgid "Library and tool updates (%1)"
-msgstr "%1 beschikbare updates"
+msgstr "%1 beschikbare bibliotheek- en hulpmiddelupdates"
 
 #: ../qml/Dialogs/SystemUpdatesDialog.qml.in:25
 msgid "These will be updated along with your apps when you choose Update all."
 msgstr ""
+"Als je op ‘Alles bijwerken’ drukt, worden deze samen met je apps bijgewerkt."
 
 #: ../qml/Dialogs/UnconfinedWarningDialog.qml.in:28
 msgid ""
@@ -1186,8 +1176,8 @@ msgstr "Alles bijwerken"
 #: ../qml/InstalledAppsPage.qml.in:157
 msgid "%1 library and tool update"
 msgid_plural "%1 library and tool updates"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 bibliotheek- en hulpmiddelupdate"
+msgstr[1] "%1 bibliotheek- en hulpmiddelupdates"
 
 #. TRANSLATORS: %1 is the number of apps that can be downgraded
 #: ../qml/InstalledAppsPage.qml.in:194
@@ -1254,7 +1244,7 @@ msgstr "OpenStore doorzoeken…"
 
 #: ../qml/SettingsPage.qml.in:78
 msgid "OpenStore Account (optional, for leaving reviews)"
-msgstr ""
+msgstr "OpenStore-account (optioneel, voor het achterlaten van recensies)"
 
 #: ../qml/SettingsPage.qml.in:86 ../qml/SignInPage.qt5.qml.in:31
 #: ../qml/SignInPage.qt6.qml.in:31
@@ -1274,14 +1264,12 @@ msgid "Only show Lomiri-compatible snaps"
 msgstr "Alleen voor Lomiri geschikte snaps tonen"
 
 #: ../qml/SettingsPage.qml.in:159
-#, fuzzy
-#| msgid "Source Code"
 msgid "Sources"
-msgstr "Broncode"
+msgstr "Bronnen"
 
 #: ../qml/SettingsPage.qml.in:167
 msgid "Refresh catalog"
-msgstr ""
+msgstr "Catalogus vernieuwen"
 
 #: ../qml/SettingsPage.qml.in:172
 msgid "About OpenStore"
@@ -1289,7 +1277,7 @@ msgstr "Over OpenStore"
 
 #: ../qml/SettingsPage.qml.in:178
 msgid "API server"
-msgstr ""
+msgstr "Api-server"
 
 #: ../qml/SettingsPage.qml.in:196
 msgid "Report an issue"
